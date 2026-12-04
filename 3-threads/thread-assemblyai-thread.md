@@ -1,0 +1,33 @@
+# AssemblyAI Pricing and Add-on Features
+
+*Last updated: 2026-11-30*
+
+## Overview
+AssemblyAI offers a base Speech-to-Text service with multiple add-on features available on a pay-as-you-go basis. The feature set is tier-dependent: some features are available only on specific model versions (STT-3.7 New vs Universal-2), creating a tier-based accuracy and capability gap. Pricing ranges from $0.15/hr base for Universal-2 to $0.26/hr total with add-ons.
+
+## Key Ideas
+- **Base STT pricing**: Universal-2 at $0.15/hr, STT-3.7 New at $0.21/hr, with Pro tier at $0.28/hr
+- **Keyterms Prompting**: $0.05/hr, up to 1000 words/phrases (max 6 words per phrase), improves transcription accuracy for domain-specific vocabulary; **not available on Universal-2**, creating a tier-based accuracy gap
+- **Speaker Diarization**: $0.02/hr, available on both STT-3.7 New and Universal-2, segments transcripts by speaker
+- **Medical Mode**: $0.15/hr, optimizes transcription for medical terminology and healthcare conversations; available on both model versions
+- **Prompting**: $0.05/hr, allows users to describe audio in plain language (domain, scenario, conversation details) to improve accuracy; **not supported on Universal-2**
+- **Dictation API**: Real-time continuous voice input transcription; one of three real-time STT offering categories
+- **Custom pricing tier**: Available by contacting sales; provides custom rate limits, enhanced concurrency, and enterprise-grade flexibility for AI workloads; no public pricing rates
+
+## Tier Disparities and Frictions
+- **Keyterms vs. Universal-2**: Users on the $0.15/hr Universal-2 plan cannot access Keyterms Prompting regardless of domain-specific needs, potentially locking them into the higher-priced STT-3.7 New plan ($0.21/hr + $0.05/hr = $0.26/hr total) just to gain term-level accuracy control
+- **Medical Mode accessibility**: Medical Mode at $0.15/hr is available on both versions, but combined with base rate, Universal-2 users pay $0.30/hr total vs STT-3.7 New at $0.36/hr total — a smaller gap than Keyterms but still a pricing consideration
+- **Prompting restriction**: Same as Keyterms — not available on Universal-2, creating a functional limitation for users who would benefit from descriptive prompt engineering
+- **Dictation availability**: Offered as a real-time category but pricing and model availability varies by version
+
+## Open Questions
+- Verify whether the Keyterms Prompting restriction on Universal-2 is technically incompatible or a deliberate pricing strategy to drive upgrades
+- Track if the Iceberg Data Catalog integration being referenced in later captures is being used in actual AI workflows or remains theoretical
+- Monitor whether the Progressive capture pattern (10-31 no, 11-01 no, 11-02 no, 11-03 yes, 11-04 no, 11-05 yes, 11-06 yes, 11-30 yes) for Ask AI–like selective feature deployment stabilizes or continues intermittently
+- Determine if the $200 Deepgram credit (43,000 min / 700 hrs) comparison point is useful for AssemblyAI users cross-evaluating platforms
+
+## Actualización 2026-12-03
+- 1 nuevo átomo del 3 de diciembre de 2026 documenta AssemblyAI: prompting add-on a $0.05/hr disponible solo en STT-3.7 New, no en Universal-2. La disparidad de pricing tiers entre Universal-2 y STT-3.7 New persiste, con Keyterms Prompting incluído en Universal-2 pero Prompting disponible solo en el tier premium. Medical Mode disponible en ambas versiones a $0.15/hr adicional. El atom confirma la brecha de características entre model versions y sus implicaciones de costo.
+
+## Actualización 2026-12-01
+- 1 nuevo átomo del 1 de diciembre de 2026 documenta AssemblyAI: pricing tiers (Universal-2 $0.15/hr, STT-3.7 New $0.21/hr, Pro $0.28/hr), restricción de Keyterms Prompting disponible solo en STT-3.7 New (no en Universal-2), y Medical Mode disponible en ambas versiones a $0.15/hr adicional. El atom confirma la brecha de características entre model versions y sus implicaciones de costo.
