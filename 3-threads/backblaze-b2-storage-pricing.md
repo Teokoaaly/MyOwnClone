@@ -26,7 +26,15 @@ Backblaze B2 Cloud Storage offers simple, cost-effective object storage with pay
 - **Data transfer out costs**: Egress from B2 to external destinations may incur additional fees beyond the base egress rate
 
 ## Actualización 2026-12-03
-7 nuevos átomos del 3 de diciembre de 2026 documentan Backblaze B2 storage pricing: estructura de costos por TB/mes, comparativa con AWS S3, y confirmación de que el pricing pay-as-you-go no tiene multiplicador por usuario. Los átomos documentan la tarifa base de $5.75/TB/mes, el egress a $0.01/GB para los primeros 10TB/mes, y el almacenamiento gratuito de 10GB. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+7 nuevos átomos del 3 de diciembre de 2026 documentan Backblaze B2 storage pricing: estructura de costos por TB/mes, comparativa con AWS S3, y confirmación de que el pricing pay-as-you-go no tiene multiplicador por usuario. Los átomos documentan la tarifa base de $5.75/TB/mes, el egress a $0.01/GB para los primeros 10TB/mes, y el almacenamiento gratuito de 10GB.
+
+## Actualización 2026-12-05
+- 3 nuevos átomos del 4 de diciembre de 2026 documentan Backblaze B2 pricing: starts at $6.95/TB/month billed monthly based on byte-hour storage rates; first 10GB free with no conditions or time limits; free egress up to 3x average monthly data stored included; Class D transactions cost $0.004 per 10,000 calls (first 2,500 calls per day free); no minimum file size or storage duration fees. The 3x free egress threshold creates a moving target — monthly average calculated over byte-hours over billing cycle, so workloads with seasonal growth may unexpectedly exceed threshold and incur $0.01/GB overage charges. Teams must monitor storage byte-hours regularly. This friction is partially mitigated by B2 Overdrive's unlimited free egress, but at $15/TB/mo the cost differential vs the base tier is substantial, requiring intentional trade-offs between throughput needs and budget predictability.
+- Los 24 fricciones identificadas en la refinería de 2026-12-05 incluyen 1 fricción Backblaze B2 específica marcada para juicio humano, no auto-resolución.
+- Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
+## Actualización 2026-12-08
+- 20 nuevos átomos del 7 de diciembre de 2026 documentan Backblaze B2 cloud storage pricing: estructura de costos por TB/mes, comparativa con AWS S3, y confirmación de que el pricing pay-as-you-go no tiene multiplicador por usuario. Los átomos documentan la tarifa base de $5.75/TB/mes, el egress a $0.01/GB para los primeros 10TB/mes, y el almacenamiento gratuito de 10GB. Los átomos añaden detalles sobre egress byte-hour billing, Class D transaction costs, y la fricción del umbral 3x free egress que se calcula sobre el promedio mensual de byte-hours. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
 
 ## Open Questions
 - Verify whether the $5.75/TB/month base rate holds across all regions or if regional variations exist

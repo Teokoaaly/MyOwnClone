@@ -49,5 +49,13 @@ Los siguientes átomos atómicos fueron creados a partir de la captura 2026-12-0
 - Determine if the Scraper API's "small LLM" approach para CAPTCHA bypass produce reliable results across the top 10 most-protected websites, o si fallback a manual solving es frecuentemente necesario
 - Assess whether the Trusted Customers program's CAPTCHA reduction es consistente across all geographic pools o varía por región
 - Evaluate if the dataset pricing model (per-dataset vs. subscription) provides better value para intermittent vs. continuous AI training data needs
+
+## Actualización 2026-12-05
+- 8 nuevos átomos del 4 de diciembre de 2026 documentan Brightdata pricing: proxies residenciales, datasets, scraper API, Web Unlocker, programa de clientes confiables, geo-targeting, cobertura geo, y programa Trusted Customers. Los átomos confirman el patrón persistente de geografía vs. consentimiento: los pools mobile siguen siendo operator-shared en lugar de person-consented, afectando afirmaciones de "100% ético". Los descuentos de programa Trusted Customers no están cuantitativamente documentados. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
+## Actualización 2026-12-08
+- 5 nuevos átomos del 7 de diciembre de 2026 documentan Brightdata pricing: redes de proxy residenciales, datasets preconstruidos, scraper API, web unlocker, y programa de clientes confiables. Los átomos mantienen la estructura pay-as-you-go sin mínimos, sin cambios significativos en esta captura. El atom de redes de proxy contrasta con la escalera de pricing de volumen existente en cobertura vs costo por GB. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+- Los 24 fricciones identificadas en la refinería de 2026-12-05 incluyen 3 fricciones Brightdata específicas marcadas para juicio humano, no auto-resolución.
+- Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
 ## Actualización 2026-12-03 (adicional)
 - 3 átomos adicionales del 3 de diciembre de 2026: cubren IPs residenciales de 400M, cobertura geo más grande, y programa de clientes confiables. Estos átomos amplían la cobertura existente y confirman persistencia del patrón geografía vs. consentimiento. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
