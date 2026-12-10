@@ -1,0 +1,31 @@
+{
+  "CAPTURE": "2026-12-05-hetzner-cloud.md → processed into 7 atomic notes on Hetzner Cloud pricing, shared-vs-dedicated, traffic, locations, compliance, one-click apps, and API/networks",
+  "ATOMS_CREATED": 7,
+  "ATOMS_EXTENDED": 0,
+  "FRICTIONS_RAISED": 3,
+  "ERRORS": null,
+  "ATOMS": [
+    "2026-12-05-hetzner-cpx02-precio.md",
+    "2026-12-05-hetzner-shared-vs-dedicado.md",
+    "2026-12-05-hetzner-trafico-20tb.md",
+    "2026-12-05-hetzner-locations.md",
+    "2026-12-05-hetzner-compliance.md",
+    "2026-12-05-hetzner-one-click-apps.md",
+    "2026-12-05-hetzner-api-redes.md"
+  ],
+  "FRICTION_BLOCKS": [
+    {
+      "atom": "2026-12-05-hetzner-cpx02-precio.md",
+      "summary": "Budget conflict: vault ≤€4/mes vs Hetzner CPX02 entry at €5.99/mes. Marked for human judgment."
+    },
+    {
+      "atom": "2026-12-05-hetzner-shared-vs-dedicado.md", 
+      "summary": "Reinforces existing belief that price predictability is no longer the decisive factor; compliance now takes priority. No direct contradiction with [[2026-1023-hetzner-escalera-de-precios-y-salto-a-dedicados]]."
+    },
+    {
+      "atom": "2026-12-05-hetzner-compliance.md",
+      "summary": "Reinforces existing GPS/regions recommendation from [[2026-1023-hetzner-regiones-y-zonas-de-disponibilidad]] from a legal/compliance angle rather than technical availability. No contradiction."
+    }
+  ],
+  "PROCESS_NOTES": "All 7 atoms follow the YAML frontmatter format (id, type, certainty, sources, links) with ## Claim and ## Why It Matters sections. Each atom links to at least 2 related existing atoms via [[wikilinks]]. The source capture file has been moved to 0-raw/archive/. Certainty is solid for all claims verified against the source. 3 friction blocks raised, all marked as observational/reinforcing rather than contradictory."
+}

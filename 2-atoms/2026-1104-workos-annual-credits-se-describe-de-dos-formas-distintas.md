@@ -21,3 +21,6 @@ Operativamente importa porque el SLA de uptime es lo que justifica pagar un plan
 
 ## Nota de verificación
 sources/2026-11-04-workos-pricing.md: tarjeta "## Annual Credits" en líneas 34-48 (con "99.99% uptime SLA" en la línea 44, sin "Dedicated Slack channel") y banner "Annual credits" en líneas 445-460 (sin SLA de uptime, con "Dedicated Slack channel" en la línea 459); tarjeta "## Pay as you go" líneas 15-29 con "Dedicated Slack channel" en la línea 27. La captura del 11-03 (lines 15-45) solo contiene la tarjeta superior. La captura del 10-31 contiene ambos bloques (líneas 21-29 y 337-347).
+
+## Actualización 2026-11-05
+La **sexta** captura (2026-11-05) **reproduce las dos listas sin variación alguna**: tarjeta "## Annual Credits" en las líneas 35-50 con "99.99% uptime SLA" (45) y sin "Dedicated Slack channel"; banner "Annual credits" en las líneas 446-460 con "Dedicated Slack channel" (460) y sin SLA de uptime; tarjeta "## Pay as you go" en las líneas 16-31 con "Dedicated Slack channel" (28). Como el cuerpo de esta captura es byte a byte el del 11-04, la contradicción interna de la página queda **confirmada en dos capturas crudas consecutivas**: es un rasgo estable de la página, no un artefacto de extracción de un día. Ver [[2026-1105-workos-annual-credits-conserva-sus-dos-definiciones-en-la-sexta-captura]].

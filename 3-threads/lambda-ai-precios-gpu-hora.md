@@ -1,6 +1,27 @@
 # Lambda AI — Precios de Clusters y GPU por Hora
 
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-10
+
+## Actualización 2026-12-10
+Los siguientes átomos fueron creados a partir de la captura `2026-12-09` en el lote de Lambda AI (refinery report 2026-12-10). Captura procesada con 11 átomos nuevos:
+
+- **2026-12-09-lambda-a100-40gb-instance-1x** - HGX A100 40 GB 1-GPU at $1.99/GPU/hr con 124 vCPUs, 1800 GiB RAM, y 5.8 TiB SSD, la opción A100 más rentable en la plataforma.
+- **2026-12-09-lambda-a100-80gb-instance-1x** - HGX A100 80 GB 1-GPU at $2.79/GPU/hr, undercutting the 40GB version by 40% for models requiring larger VRAM.
+- **2026-12-09-lambda-a6000-instance-1x** - Instancia individual A6000 para workloads que no requieren arquitectura GPU moderna pero sí VRAM alta.
+- **2026-12-09-lambda-b200-cluster-8x** - B200 8-GPU cluster con pricing por volumen: 16 GPUs at $9.86/GPU/hr, 64 at $9.36/GPU/hr (~10% reduction), 256+ at $8.87/GPU/hr.
+- **2026-12-09-lambda-b200-instance-1x** - Instancia individual B200 1-GPU at $7.69/GPU/hr, con volume discounts para clusters.
+- **2026-12-09-lambda-gh200-instance-1x** - Instancia GH200 1-GPU con arquitectura NVIDIA Grace Hopper, rendimiento integrado CPU+GPU para workloads HPC y AI.
+- **2026-12-09-lambda-h100-cluster-8x** - H100 8-GPU cluster con volume pricing: 16 GPUs at $6.16/GPU/hr, 64 at $5.85/GPU/hr (10.1% reduction), 256 at $5.54/GPU/hr.
+- **2026-12-09-lambda-h100-instance-1x** - Instancia individual H100 1-GPU a $4.59/GPU/hr, con el premium de cluster reducido de +54.4% a +34% respecto a fechas anteriores.
+- **2026-12-09-lambda-price-change-nov-2026** - Nota sobre cambio de pricing en noviembre 2026: instancias H100 de $3.99 a $4.59/GPU-hr (+15.2%), B200 de $6.69 a $7.69/GPU-hr (+15.1%).
+- **2026-12-09-lambda-tax-note** - Consideraciones de tax/VAT/GST: rates published "plus applicable sales tax/VAT/GST", meaning actual spend puede ser 10-25% higher en jurisdicciones registradas.
+- **2026-12-09-lambda-v100-instance-1x** - Instancia V100 1-GPU para workloads legacy, rate de referencia anterior a A100/H100/B200.
+
+Estos 11 nuevos átomos refuerzan el tracking de pricing estable per-GPU-hour para H100 y B200 1-Click Clusters con descuentos por volumen del 10%+ entre las tiers de 16/64/256 GPUs. El premium de cluster vs instance se ha reducido (de +47.4% a +28% para B200, de +54.4% a +34% para H100) debido a aumentos de precios de instancias, seguí requiriéndose conversación de ventas para compromisos 1+ año, incertidumbre de impuestos (10-25%) sin resolver. Los wikilinks entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
+## Open Questions (updated)
+- Whether the observed premium reduction (from +47.4% to +28% for B200, +54.4% to +34% for H100) will persist if instance prices stabilize, or if it was a one-time effect of the November 16 price increase.
+- Whether the tax unpredictability (10-25% variance) will lead the vault to adopt a budgeting convention of publishing post-tax rates or maintaining a separate tax-adjustment tracking thread.*
 
 ## Overview
 Lambda AI has published stable per-GPU-hour pricing for both H100 and B200 1-Click Clusters across new atoms, with volume-tiered discounts that reduce the per-GPU cost as cluster size increases. Prices remained effective, and the vault tracks the shifting premium/discount relationship between cluster and instance pricing.

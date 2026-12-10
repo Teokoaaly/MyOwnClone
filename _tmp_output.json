@@ -1,0 +1,12 @@
+{
+  "ATOMS_CREATED": ["2026-1106-auth0-render-reducido-interactivo", "2026-1106-auth0-selector-caso-uso", "2026-1106-auth0-definiciones-clave", "2026-1106-auth0-plan-overview-table"],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "/home/haxth3/wiki/0-raw/2026-11-06-auth0-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": [
+    "[[2026-1105-auth0-render-completo-identico-por-sexta-captura-consecutiva]] (escrita el 11-05) asume que el contenido de auth0.com/pricing es estable y byte-a-byte idéntico en renders completos desde 11-01. Este átomo presiza que no todos los renders son iguales: 11-06 es un render reducido con estructura distinta, lo que significa que el patrón de estabilidad se aplica solo a los renders completos, no a los reducidos.",
+    "Las capturas previas del vault (11-01, 11-02, 11-04, 11-05) registraron el contenido del render completo sin hacer mención a la pestaña activa B2B o B2C. Este átomo presiza que átomos anteriores puedan haber estado leyendo la columna equivocada (B2C en lugar de B2B o viceversa) sin el indicador correspondiente.",
+    "Definitions previas en el vault sobre MAU y Organizations no tienen una fuente citada en sources/ — solo referencias entre átomos. A partir de ahora, cualquier átomo que use los términos MAU, Organizations o Enterprise Connections debe enlazar a [[2026-1106-auth0-definiciones-clave]] como definición autorizada, a menos que ya tenga una fuente primaria mejor.",
+    "La tabla 11-06 muestra precios de entry ($35/$150/$240/$800) que coinciden con los registers en [[2026-1104-auth0-enterprise-mfa-incluido-en-b2c-essentials-pero-addon-en-b2b]] y [[2026-1101-auth0-b2b-essentials-escala-por-mau]]. No hay contradicción directa. Sin embargo, la tabla omite la salvedad de que Enterprise MFA es un add-on de $100/mes en Essentials B2B, por lo que el costo 'de verdad' de entry B2B Essentials con MFA es $250/mes, no $150."
+  ]
+}

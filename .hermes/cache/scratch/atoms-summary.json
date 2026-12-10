@@ -1,0 +1,7 @@
+{
+  "ATOMS_CREATED": ["2026-12-08-auth0-free-plan.md", "2026-12-08-auth0-essentials-plan.md", "2026-12-08-auth0-professional-plan.md", "2026-12-08-auth0-enterprise-plan.md", "2026-12-08-auth0-ai-identity.md", "2026-12-08-auth0-fine-grained-auth.md", "2026-12-08-auth0-attack-protection.md", "2026-12-08-auth0-private-cloud.md", "2026-12-08-auth0-adaptive-mfa.md", "2026-12-08-auth0-m2m-tokens.md", "2026-12-08-auth0-highly-regulated-identity.md", "2026-12-08-auth0-advanced-extensibility.md", "2026-12-08-auth0-startups.md", "2026-12-08-auth0-nonprofits.md"],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-08-auth0-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": ["Free plan promotes Self-Service SSO/SCIM as 'New' while Essentials requires B2B upgrade for same features (same-day contradiction), Professional/B2B upgrade footnote economic disparity ($150 vs $800), Enterprise plan B2C-to-B2B transition friction, Startup program free-year renewal ambiguity, HIPAA/PCI compliance plan-tier availability unclear, Maximum Actions/forms limits not quantified on pricing page"]
+}

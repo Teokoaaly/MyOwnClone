@@ -1,0 +1,52 @@
+{
+  "CAPTURE": "Aiven pricing page capture from 2026-11-29, containing 6 main pricing plans (Free, Developer, Hobbyist, Startup, Business, Premium) for PostgreSQL and other services, with detailed resource allocations, feature matrices, and support tier descriptions. Source: https://www.aiven.io/pricing, word_count: 5217.",
+  "ATOMS_CREATED": [
+    "pricing_plan_Free_$0_monthly_1GB_storage_1_VM_cannot_select_cloud_region",
+    "pricing_plan_Developer_$5_monthly_1GB_storage_1_VM_cannot_select_cloud_region",
+    "pricing_plan_Hobbyist_starting_from_$12_monthly_1GB_8GB_1_VM_DigitalOcean_GoogleCloud_OVH",
+    "pricing_plan_Startup_starting_from_$75_monthly_0.10_hour_AWS_DigitalOcean_GoogleCloud_Azure_OVH_UpCloud_2-32_VMs_4-192GB_80GB-11TB",
+    "pricing_plan_Business_starting_from_$180_monthly_0.25_hour_AWS_DigitalOcean_GoogleCloud_Azure_OVH_UpCloud_2-32_VMs_4-192GB_80GB-11TB_2_VMs_high_availability",
+    "pricing_plan_Premium_starting_from_$270_monthly_0.37_hour_AWS_DigitalOcean_GoogleCloud_Azure_OVH_UpCloud_2-32_VMs_4-192GB_80GB-11TB_3_VMs_high_availability_standby",
+    "postgresql_feature_PITR_Free_Single_backup_only_Developer_Single_backup_only_Hobbyist_Single_backup_only_Startup_2_days_Business_14_days_Premium_30_days",
+    "postgresql_feature_PITR_time_increments_across_plans_Free_single_backup_only_to_Premium_30_days",
+    "postgresql_feature_availability_Free_Developer_cannot_select_cloud_Hobbyist_3_clouds_Startup_6_clouds_Business_6_clouds_Premium_6_clouds",
+    "postgresql_feature_storage_dynamic_sizing_Free_not_available_Developer_not_available_Hobbyist_not_available_Startup_available_addl_cost_Business_available_addl_cost_Premium_available_addl_cost",
+    "postgresql_feature_connection_pooling_present_ across_all_plans",
+    "postgresql_feature_high_availability_Free_absent_Developer_absent_Hobbyist_absent_Startup_99.99%_Business_high_availability_Premium_high_availability_standby",
+    "postgresql_feature_read_only_replica_access_Free_absent_Developer_absent_Hobbyist_absent_Startup_present_Business_present_Premium_present",
+    "postgresql_feature_performance_graphs_present_ across_all_plans",
+    "postgresql_feature_encrypted_disk_network_present_ across_all_plans",
+    "postgresql_feature_real_time_backups_present_ across_all_plans",
+    "service_supported_MySQL_similar_plan_structures_Free_Developer_Hobbyist_Startup_Business_Premium",
+    "service_supported_Valkey_similar_plan_structures",
+    "service_supported_OpenSearch_similar_plan_structures",
+    "service_supported_Kafka_similar_plan_structures",
+    "service_supported_Kafka_Connect_similar_plan_structures",
+    "service_supported_Kafka_MirrorMaker2_similar_plan_structures",
+    "service_supported_ClickHouse_similar_plan_structures",
+    "service_supported_DataHub_similar_plan_structures",
+    "service_supported_Runtime_similar_plan_structures",
+    "byoc_offering_Run_Aiven_services_in_own_cloud_account_lower_TCO_self_service_automation_contact_for_info",
+    "marketplace_purchasing_AWS_GoogleCloud_Azure_markets_spends_counts_toward_existing_commitments",
+    "annual_commitments_prepaid_discounts_eligible_customers_upfront_usage_unlocked_better_pricing",
+    "pricing_comparison_vs_self_managed_Aiven_bundles_software_infrastructure_operational_expertise_hourly_rate_self_managed_production_database_streaming_cluster_150k-300k_plus_year_per_service",
+    "support_tiers_included_default_development_staging_best_effort_response",
+    "support_tiers_business_support_production_guaranteed_response_times",
+    "support_tiers_enterprise_support_mission_critical_dedicated_support_tighter_SLAs"
+  ],
+  "ATOMS_EXTENDED": [
+    "plan_feature_matrix_postgresql_free_developer_hobbyist_startup_business_premium_with_52_feature_cells_across_6_plans",
+    "price_point_gradient_from_free_to_270_monthly_with_hourly_rates_from_N_A_to_0.37_per_hour",
+    "cloud_provider_coverage_evolution_from_Limited_to_6_major_clouds_across_tiers",
+    "storage_scaling_availability_progression_from_no_scaling_Free_to_dynamic_addl_cost_startup_premium",
+    "SLA_tier_progression_from_no_SLA_Free_to_99.99%_Developer_to_high_availability_Business_to_ha_standby_Premium"
+  ],
+  "FRICTIONS_RAISED": [
+    "Free and Developer plans cannot select specific cloud or region limiting flexibility",
+    "Dynamic disk sizing available only from Startup tier upward adding cost complexity",
+    "PITR retention varies significantly across plans creating upgrade pressure",
+    "Connection pooling present across all plans but not explicitly highlighted in Free/Developer",
+    "Annual discounts available but eligibility not specified creating uncertainty"
+  ],
+  "ERRORS": []
+}

@@ -1,0 +1,18 @@
+---
+id: 2026-1105-deepgram-los-dos-bytes-de-diferencia-son-una-linea-en-blanco-y-un-salto-de-linea
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-deepgram-pricing.md, sources/2026-11-04-deepgram-pricing.md, sources/2026-11-01-deepgram-pricing.md, sources/2026-11-02-deepgram-pricing.md, sources/2026-11-03-deepgram-pricing.md, sources/2026-10-31-deepgram-pricing.md]
+links: ["[[2026-1104-deepgram-renderizado-completo-restaurado-identico-al-11-01]]", "[[2026-1104-deepgram-el-word-count-del-frontmatter-no-es-fiable-como-metrica-de-cobertura]]", "[[2026-1103-deepgram-captura-11-03-rendering-reducido-y-sin-enlaces]]"]
+---
+
+## Claim
+El crecimiento del fichero de captura de `deepgram.com/pricing` entre el **11-04 (10.315 bytes) y el 11-05 (10.317 bytes)** se explica **íntegramente por dos bytes de espacio en blanco**, verificados por `diff`: (1) una **línea en blanco adicional** insertada tras el bloque de frontmatter —el 11-05 es la **única** de las seis capturas que la tiene; el 11-01, el 11-02, el 11-03 y el 10-31 pasan directamente de `---` a `[Deepgram home](...)`— y (2) un **salto de línea final** (el 11-04 terminaba en `...promptly.` sin `\n`; el 11-05 termina en `...promptly.\n`). Ni una palabra, ni una cifra, ni un enlace del cuerpo cambia. La captura del 11-05 es por tanto **la segunda variante de la variante A** (A + línea en blanco post-frontmatter + salto de línea final), mientras que el 11-02 es la variante A + salto de línea final sin línea en blanco (10.316 bytes) y el 11-01 y el 11-04 son A "cruda" (10.315 bytes).
+
+## Why It Matters
+Corrige la lectura de los "2 bytes de diferencia" que el orquestador registró como `word_count 10315 -> 10317`: **el campo `word_count` del frontmatter es 1560 en ambas capturas**, así que 10.315 y 10.317 son tamaños de fichero, no recuentos de palabras, y la cifra "1560" del metadato no se mueve en absoluto. Consecuencia operativa para el pipeline: **el tamaño en bytes de una captura solo puede compararse si antes se normaliza el final de línea y el separador post-frontmatter**, porque en este slug la diferencia entre "dos capturas iguales" y "dos capturas distintas" es de 1–2 bytes de blanco terminal. Es la regla que este átomo deja escrita: ante un delta de bytes, `diff` primero, y si el diff solo muestra `\ No newline at end of file` y una línea vacía, **no hay novedad de contenido que atomizar** — como yahappened con la alternancia del pie de Audio Intelligence documentada en [[2026-1104-deepgram-el-word-count-del-frontmatter-no-es-fiable-como-metrica-de-cobertura]] y con el contraste de bytes 8.060 vs 10.315 de [[2026-1103-deepgram-captura-11-03-rendering-reducido-y-sin-enlaces]], donde el byte sí era una medida válida porque la diferencia era de 2.255 bytes, no de 2.
+
+## [FRICTION]
+> [[2026-1104-deepgram-el-word-count-del-frontmatter-no-es-fiable-como-metrica-de-cobertura]] (escrita hace 1 día) afirma que "las del 11-01, 11-02 y 11-04 declaran `word_count: 1560` frente a **1.559 palabras reales (10.239 bytes)**".
+> Al medir el fichero de `sources/` directamente, el 11-04 tiene **10.315 bytes** (`wc -c`) y **1.556 palabras** de cuerpo (`tail -n +7 | wc -w`; 1.566 contando el frontmatter), no 10.239 bytes ni 1.559 palabras. La conclusión del átomo viejo —que el metadato no es una medida de cobertura— **se mantiene intacta**, pero sus cifras de referencia no reproducen sobre los ficheros actuales: o se midió otra versión de los ficheros, o el recuento excluyó tokens distintos.
+> Ambas no pueden ser exactamente correctas: los bytes son 10.315 y el recuento de palabras del cuerpo es 1.556 en el fichero auditado. Marcado para juicio humano, no auto-resuelto.

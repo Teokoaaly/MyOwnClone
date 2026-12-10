@@ -19,3 +19,8 @@ Confirma que la captura reducida del 2026-11-03 fue un **artefacto del extractor
 
 ## Nota de verificación
 La identidad byte a byte se verificó con `diff` entre `sources/2026-11-01-auth0-pricing.md`, `sources/2026-11-02-auth0-pricing.md` y `sources/2026-11-04-auth0-pricing.md`: la única diferencia es `captured: 2026-11-0X`. El recuento de 4.068 palabras y 596 líneas procede del frontmatter y del recuento directo del archivo. La sección "How to Use This Document" y su fórmula de total son lectura literal de las líneas 15-25 de la fuente.
+
+## Actualización 2026-11-05
+Fuente: `sources/2026-11-05-auth0-pricing.md` (sexta captura del slug).
+
+La captura del **2026-11-05** vuelve a ser un **render completo** (4.068 palabras, 597 líneas) y su contenido es **byte a byte idéntico** al de las capturas del 11-01, del 11-02 y del 11-04: el `diff` solo arroja `captured: 2026-11-05` y una línea en blanco adicional tras el cierre del frontmatter (22.023 → 22.024 bytes). Es la **cuarta captura completa consecutiva** y la segunda en los dos días siguientes al render reducido del 11-03, lo que **confirma** el diagnóstico de este átomo: la captura reducida fue un artefacto del extractor y no una versión reducida de la página. Detalle en [[2026-1105-auth0-render-completo-identico-por-sexta-captura-consecutiva]].

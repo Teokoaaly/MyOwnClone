@@ -1,0 +1,21 @@
+---
+id: 2026-1105-hetzner-el-parametro-m-de-los-assets-decodifica-como-marca-de-tiempo
+type: atom
+certainty: tentative
+sources: [sources/2026-11-05-hetzner-cloud.md]
+links: ["[[2026-1104-hetzner-mismo-deploy-de-assets-pero-valores-distintos-en-los-widgets]]", "[[2026-1105-hetzner-el-techo-max-mo-se-dispara-un-orden-de-magnitud]]", "[[2026-1105-hetzner-septima-captura-capa-estatica-identica]]", "[[2026-1103-hetzner-cinco-capturas-estabilidad-catalogo-vs-widgets-dinamicos]]"]
+---
+
+## Claim
+El parámetro `?m=` que Hetzner añade a las tres imágenes estáticas del tema (`pattern-background-particles-grid.svg`, `openingQuote.svg`, `cloud-location-map.svg`) **es un timestamp Unix**, y decodificado permite fechar los despliegues: **m=1792487548 → 2026-10-20 09:12:28 UTC** (captura del 10-22), **m=1793092891 → 2026-10-27 09:21:31 UTC** (capturas del 10-31, 11-01 y 11-02), **m=1793691058 → 2026-11-03 07:30:58 UTC** (capturas del 11-03 y del 11-04) y **m=1793707430 → 2026-11-03 12:03:50 UTC** (captura del 11-05). Es decir: los despliegues se espacian **~7 días** (7,01 y 6,92 días entre los tres primeros) pero hubo **dos despliegues el mismo 2026-11-03 separados por 4 h 33 min**, y **la captura del 2026-11-04 siguió sirviendo el build de las 07:30 mientras la del 11-05 ya servía el de las 12:03**.
+
+## Why It Matters
+Añade la pieza que faltaba para cerrar el diagnóstico del ruido en los widgets: **ahora se puede fechar el redespliegue y ver que no coincide con el cambio de valores**. La captura del 11-05 es la primera servida desde un build nuevo, y sus widgets son **€ -344,90 / € -373,98 / € -2,506,74** y **€ -7.833,14** de ahorro medio; la del 11-04, servida desde el build anterior, daba **€ -27,93 / € -30,33 / € -203,90** y **€ -4.633,59**. Y a la inversa, el 11-03 y el 11-04 compartían build y aun así renderizaban valores distintos. **Ninguna de las dos hipótesis de "cambio" sobrevive**: ni el redespliegue ni la ausencia de redespliegue explican el movimiento de las cifras, porque en ambos casos los valores cambian ([[2026-1104-hetzner-mismo-deploy-de-assets-pero-valores-distintos-en-los-widgets]]). La consecuencia práctica es la que ya sostiene el vault: **las re-capturas de esta URL no pueden "arreglar" ni fijar una cifra dinámica**, así que el pipeline debe tratar los widgets como ruido y leer solo el catálogo estático ([[2026-1105-hetzner-septima-captura-capa-estatica-identica]], [[2026-1103-hetzner-cinco-capturas-estabilidad-catalogo-vs-widgets-dinamicos]]).
+
+## [FRICTION]
+> [[2026-1104-hetzner-mismo-deploy-de-assets-pero-valores-distintos-en-los-widgets]] (escrita hace 2 días) afirma que las tres imágenes estáticas "cambian **una sola vez** en toda la serie de capturas" y usa ese hecho para concluir que "no es un redespliegue del sitio".
+> Este átomo presiona esa creencia en un punto concreto: **el parámetro `?m=` sí es una marca de tiempo de build, y hubo un segundo despliegue el 2026-11-03 a las 12:03 que la captura del 11-04 no recogió**. Es decir, el "una sola vez" era cierto solo porque la serie todavía no había alcanzado el siguiente despliegue, y la lectura "mismo build ⇒ valores distintos" es solo la mitad del argumento: el 11-05 añade el otro lado, **build distinto ⇒ valores también distintos**, con un salto de magnitud de ×12,3 en los techos ([[2026-1105-hetzner-el-techo-max-mo-se-dispara-un-orden-de-magnitud]]). El redespliegue queda **descartado como causa en ambas direcciones**, lo cual es un diagnóstico más fuerte que el del átomo viejo.
+> Ambas no pueden ser completamente correctas en su lectura completa: o el parámetro `?m=` no refleja el build que sirve los widgets, o el 11-04 se sirvió de un build distinto del que la URL de esa captura referencia. Marcado para juicio humano, no auto-resuelto.
+
+## Nota de verificación
+Los cuatro valores `?m=` se han extraído directamente de las URL de las tres imágenes del tema en cada captura de `sources/` y se han convertido a UTC. Este dato **no aparece en el texto de la página**: es un parámetro de URL de un asset, y se usa aquí como marca de build, no como afirmación de la fuente. La periodicidad de ~7 días es una lectura de cuatro puntos, no una frecuencia demostrada. `certainty: tentative` por esa razón. El salto entre el build de las 07:30 y el de las 12:03 del 2026-11-03 (16.372 segundos) es el intervalo más corto de la serie.

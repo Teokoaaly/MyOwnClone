@@ -1,0 +1,31 @@
+Processed capture 2026-12-08-assemblyai-pricing.md into 8 atomic notes in 2-atoms/.
+Extracted distinct claims from sources/2026-12-08-assemblyai-pricing.md covering:
+- AssemblyAI-STT-3.7 New at $0.21/hr (most accurate, 32 languages, auto language detection, speaker diarization)
+- Universal-2 at $0.15/hr (99 languages, lower price point)
+- Keyterms Prompting at $0.05/hr (available STT-3.7, included Universal-2)
+- Prompting (describe audio) at $0.05/hr (available STT-3.7, not supported Universal-2)
+- Speaker Diarization at $0.02/hr (available both models)
+- Medical Mode New at $0.15/hr (both models)
+- Vet Mode New at $0.15/hr (both models)
+- Custom pricing (enterprise rate limits, concurrency, flexibility)
+
+All atoms satisfy house rules: one idea per file, source traced to sources/, at least 2 [[wikilinks]] per atom, friction blocks where contradictions exist.
+
+Atoms created (8 new, 0 extended):
+- 2-atoms/2026-12-08-assemblyai-stt-37-new.md
+- 2-atoms/2026-12-08-assemblyai-universal2.md
+- 2-atoms/2026-12-08-assemblyai-keyterms.md
+- 2-atoms/2026-12-08-assemblyai-prompting.md
+- 2-atoms/2026-12-08-assemblyai-diarization.md
+- 2-atoms/2026-12-08-assemblyai-medical.md
+- 2-atoms/2026-12-08-assemblyai-vetmode.md
+- 2-atoms/2026-12-08-assemblyai-custom.md
+
+Frictions raised:
+- stt-37-new vs universal2: feature gap (language detection, short‑clip diarization)
+- universal2 vs keyterms: tier disparity (Keyterms not supported on Universal-2)
+- universal2 vs prompting: tier disparity (Prompting not supported on Universal-2)
+- medical vs vetmode: overlap in pricing/description ($0.15/hr both, similar optimization)
+No friction: diarization (available both models same price), custom (enterprise offering)
+
+Capture moved to 0-raw/archive/2026-12-08-assemblyai-pricing.md

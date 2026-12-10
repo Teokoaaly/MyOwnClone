@@ -1,0 +1,16 @@
+---
+id: 2026-1105-auth0-m2m-access-for-organizations-incluido-en-professional-b2b-y-nunca-en-b2c
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-auth0-pricing.md]
+links: ["[[2026-1101-auth0-m2m-tokens-5k-incluidos-en-professional]]", "[[2026-1104-auth0-m2m-addon-en-essentials-b2b-choca-con-el-feature-matrix]]", "[[2026-1103-auth0-organizaciones-5-en-free-y-10-en-essentials]]", "[[2026-1022-arquitectura-rac-tres-modos-por-clon]]"]
+---
+
+## Claim
+La fila "**M2M Access for Organizations**" del feature matrix de Auth0 es una de las siete filas en que **B2C y B2B divergen**, y es la única en la que la capacidad es **imposible en B2C** y **nativa en B2B**: en **B2C** es "Not available | Not available | Not available | Select Enterprise Plans" (Free / Essentials / Professional / Enterprise) — es decir, **no se puede tener M2M sobre organizaciones en ningún plan de consumo, ni siquiera en Professional de $240**; en **B2B** es "Not available | Not available | **Included** | Select Enterprise Plans", es decir, **Professional B2B ($800/mes) la incluye**. La línea contigua, "Long Lived Sessions", es idéntica en ambas columnas ("Not available" hasta Enterprise).
+
+## Why It Matters
+El vault ya sabe que el contador de tokens M2M es una variable **independiente del MAU** y que su add-on tiene una fricción documentada ([[2026-1101-auth0-m2m-tokens-5k-incluidos-en-professional]], [[2026-1104-auth0-m2m-addon-en-essentials-b2b-choca-con-el-feature-matrix]]). Este átomo añade la dimensión que faltaba: **no es lo mismo tener tokens M2M que tenerlos *scoped* a una organización**. Para un producto multi-tenant en el que cada cliente es una organization ([[2026-1022-arquitectura-rac-tres-modos-por-clon]]), los M2M "de cuenta" sirven para integraciones backend-backend del propio proveedor, mientras que los M2M **por organización** son los que un cliente puede usar para acceder a la API del proveedor sin credenciales globales. Es exactamente la capacidad que el vault necesita si el modelo es "cada tenant es una organization" — y la fila de "Organizations" del mismo matrix confirma que B2B Essentials ya trae "Unlimited**" organizations frente a 10 en B2C ([[2026-1103-auth0-organizaciones-5-en-free-y-10-en-essentials]]). La consecuencia operativa es una regla de plan que la página no explicita: **para un producto B2B con M2M por organización, el plan mínimo es Professional B2B ($800/mes), no Essentials**, porque Essentials no lo incluye en ninguna de las dos columnas. Y para el B2C, la conclusión es más dura: **no existe plan de consumo que dé M2M sobre organizaciones**, así que esa capacidad solo es alcanzable por la vía B2B o por la vía Enterprise ("Select Enterprise Plans").
+
+## Nota de verificación
+La fila "M2M Access for Organizations" se lee literalmente de `sources/2026-11-05-auth0-pricing.md`: línea 405 (matriz B2C) y línea 509 (matriz B2B). La fila "Long Lived Sessions" es la 407 (B2C) y la 511 (B2B). El recuento de filas divergentes (7 de 65) se obtuvo por comparación programática de las dos matrices de esa misma fuente: Enterprise Connections, Organizations, Self-Service SSO, M2M Access for Organizations, Home Realm Discovery, Enterprise MFA Factors y Security Center. El precio de $800 corresponde a la tabla "B2B Base Price by MAUs (monthly)", fila 500 MAU.

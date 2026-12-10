@@ -29,5 +29,10 @@ AssemblyAI offers a base Speech-to-Text service with multiple add-on features av
 ## Actualización 2026-12-03
 - 1 nuevo átomo del 3 de diciembre de 2026 documenta AssemblyAI: prompting add-on a $0.05/hr disponible solo en STT-3.7 New, no en Universal-2. La disparidad de pricing tiers entre Universal-2 y STT-3.7 New persiste, con Keyterms Prompting incluído en Universal-2 pero Prompting disponible solo en el tier premium. Medical Mode disponible en ambas versiones a $0.15/hr adicional. El atom confirma la brecha de características entre model versions y sus implicaciones de costo.
 
+## Actualización 2026-12-05
+- 4 nuevos átomos del 4 de diciembre de 2026 documentan AssemblyAI pricing: Speaker Diarization a $0.02/hr en ambos modelos STT-3.7 New y Universal-2; Keyterms Prompting a $0.05/hr disponible solo en STT-3.7 New (confirmando fricción de feature gating donde Universal-2 usuarios deben upgrade para term-level accuracy). Los átomos confirma la brecha de características entre model versions y sus implicaciones de costo. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+- Los 24 fricciones identificadas en la refinería de 2026-12-05 incluyen 1 fricción AssemblyAI específica marcada para juicio humano, no auto-resolución.
+- Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
 ## Actualización 2026-12-01
 - 1 nuevo átomo del 1 de diciembre de 2026 documenta AssemblyAI: pricing tiers (Universal-2 $0.15/hr, STT-3.7 New $0.21/hr, Pro $0.28/hr), restricción de Keyterms Prompting disponible solo en STT-3.7 New (no en Universal-2), y Medical Mode disponible en ambas versiones a $0.15/hr adicional. El atom confirma la brecha de características entre model versions y sus implicaciones de costo.

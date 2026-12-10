@@ -1,0 +1,6 @@
+{
+  "atoms_created": ["2026-12-03-assemblyai-pricing-prompting"],
+  "atoms_extended": ["2026-11-30-assemblyai-stt-37-new", "2026-11-29-assemblyai-keyterms-prerecorded", "2026-11-29-assemblyai-diarization-prerecorded"],
+  "frictions": ["Prompting add-on at $0.05/hr is only available for AssemblyAI-STT-3.7 New, not Universal-2, while Keyterms Prompting at same $0.05/hr rate is Included for Universal-2, creating a pricing tier disparity where users needing AI-guided prompts are locked into the higher-priced STT-3.7 New tier regardless of whether they need constrained keyterms or free-form description"],
+  "capture_processed": true
+}

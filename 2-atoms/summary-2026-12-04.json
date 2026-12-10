@@ -1,0 +1,22 @@
+{
+  "CAPTURE": "Processed 2026-12-04-learn-microsoft-azure-architecture.md into atomic notes",
+  "ATOMS_CREATED": 5,
+  "ATOMS_EXTENDED": 0,
+  "FRICTIONS_RAISED": 5,
+  "ERRORS": null,
+  "atoms_created": [
+    "2026-12-04-azure-architecture-center-catalog-structure.md",
+    "2026-12-04-azure-architecture-center-get-started-framework.md",
+    "2026-12-04-azure-architecture-center-design-areas.md",
+    "2026-12-04-azure-architecture-center-framework-cost-separation.md",
+    "2026-12-04-azure-architecture-center-frameworks-referenced.md"
+  ],
+  "frictions_raised": [
+    "Friction in catalog-structure atom references design-areas atom for category vs catalog distinction",
+    "Friction in get-started-framework atom references get-started-fundamentals and get-started-browse atoms for consistency across captures",
+    "Friction in design-areas atom references design-areas atom from 11-09 for structural stability confirmation",
+    "Friction in framework-cost-separation atom references 12-01 tech-choices atom for persistent pricing omission pattern",
+    "Friction in frameworks-referenced atom references well-architected-framework atom from 11-09 for consistent two-framework reference"
+  ],
+  "capture_archived": "/home/haxth3/wiki/0-raw/archive/2026-12-04-learn-microsoft-azure-architecture.md"
+}

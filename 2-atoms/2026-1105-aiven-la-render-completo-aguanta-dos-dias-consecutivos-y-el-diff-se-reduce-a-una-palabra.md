@@ -1,0 +1,16 @@
+---
+id: 2026-1105-aiven-la-render-completo-aguanta-dos-dias-consecutivos-y-el-diff-se-reduce-a-una-palabra
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-aiven-pricing.md]
+links: ["[[2026-1104-aiven-la-captura-vuelve-a-ser-completa-e-identica-a-la-del-11-02]]", "[[2026-1103-aiven-precios-pitr-y-nubes-estables-en-cuatro-capturas-consecutivas]]", "[[2026-1105-aiven-renombra-la-pestana-datahub-a-aiven-for-datahub]]"]
+---
+
+## Claim
+La captura del 2026-11-05 de `aiven.io/pricing` es la **primera captura completa que sigue a otra captura completa**: el render del 2026-11-04 (2.581 palabras) y el del 2026-11-05 (2.582 palabras) contienen **las nueve FAQ de la página** ("How does Aiven pricing work?", "Why does Aiven have different pricing plans?", "How does Aiven pricing compare to similar services offered by hyperscalers?", "Does Aiven offer a free plan?", "Can I run multiple Aiven services together?", "Does Aiven offer BYOC pricing, marketplace purchasing, annual commitments, or prepaid discounts?", "What does Aiven cost compared to running open source yourself?", "How does Aiven pricing compare to service-specific vendors?", "What does support cost, and is it included?", más la FAQ propia de Runtime). El ritmo de render documentado pasa a **full → reduced → full → full** (11-02 → 11-03 → 11-04 → 11-05), con el 11-03 como única anomalía. El diff byte a byte entre 11-04 y 11-05 toca **tres líneas**: el frontmatter (`captured:`, `word_count:`), un salto de línea vacío añadido tras el frontmatter y una única línea de la barra de pestañas —el tamaño del fichero pasa de 19.011 a 19.017 bytes, que son los 5 caracteres de " for " más el salto de línea final que la captura del 11-04 no tenía—.
+
+## Why It Matters
+Convierte la "captura completa" del 11-04 en **un estado estable y no en un accidente de un día**, y fija el procedimiento: desde ahora, la diferencia entre capturas de `aiven.io/pricing` se puede esperar que sea de **una sola línea de navegación**, lo que convierte cualquier cambio de texto en la tabla de precios en señal de un cambio real de precio (el caso de `lambda-ai-pricing` el mismo turno, donde la tabla subió $1,00/GPU). Para el vault esto importa porque fija cuál es la **línea base canónica** de la página —la del 11-05, con sus nueve FAQ y su tabla completa de features— frente a la del 11-03 que [[2026-1103-aiven-precios-pitr-y-nubes-estables-en-cuatro-capturas-consecutivas]] señaló como "versión canónica mínima" y que [[2026-1104-aiven-la-captura-vuelve-a-ser-completa-e-identica-a-la-del-11-02]] yaavicó como artefacto de render. La única modificación de contenido es el cambio de etiqueta que documenta [[2026-1105-aiven-renombra-la-pestana-datahub-a-aiven-for-datahub]].
+
+## [FRICTION]
+> [[2026-1104-aiven-la-captura-vuelve-a-ser-completa-e-identica-a-la-del-11-02]] afirma que el ritmo de render es "**full → reduced → full** (11-02 → 11-03 → 11-04)" y lo presenta como el ciclo observado hasta la fecha. La captura del 2026-11-05 añade un cuarto día **full**, de modo que ese patrón queda desactualizado. Ambas no pueden ser simultáneamente la descripción completa del ritmo: o la secuencia se cierra en tres estados y el 11-05 es un full más de la misma serie, o hay un ciclo distinto (full-reduced-full-full) que la nota anterior no contemplaba. Marcado para juicio humano, no auto-resuelto.

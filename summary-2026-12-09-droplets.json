@@ -1,0 +1,7 @@
+{
+  "CAPTURE": "2026-12-09-droplets",
+  "ATOMS_CREATED": ["2026-12-09-droplets-backups", "2026-12-09-droplets-basic", "2026-12-09-droplets-cpu-optimized", "2026-12-09-droplets-floating-ips", "2026-12-09-droplets-free-credit", "2026-12-09-droplets-general-purpose", "2026-12-09-droplets-marketplace-apps", "2026-12-09-droplets-memory-optimized", "2026-12-09-droplets-per-second-billing", "2026-12-09-droplets-prepayment", "2026-12-09-droplets-refund-policy", "2026-12-09-droplets-regions", "2026-12-09-droplets-snapshots", "2026-12-09-droplets-storage-optimized", "2026-12-09-droplets-taxes", "2026-12-09-droplets-v5", "2026-12-09-droplets-v5-pricing"],
+  "ATOMS_EXTENDED": 0,
+  "FRICTIONS_RAISED": 17,
+  "ERRORS": []
+}

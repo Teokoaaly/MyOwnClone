@@ -2,7 +2,7 @@
 id: 2026-1023-hetzner-cpx02-1-vcpu-5-99-al-mes
 type: atom
 certainty: solid
-sources: [sources/2026-10-22-hetzner-cloud.md, sources/2026-11-03-hetzner-cloud.md]
+sources: [sources/2026-10-22-hetzner-cloud.md, sources/2026-11-03-hetzner-cloud.md, sources/2026-12-09-cloud.md]
 links: ["[[2026-1023-hetzner-presupuesto-4-euros-no-alcanza]]", "[[2026-1023-hetzner-escalera-de-precios-y-salto-a-dedicados]]", "[[2026-1022-live-verify-deployment-migrada-a-vps-nginx]]"]
 ---
 

@@ -1,0 +1,7 @@
+{
+  "CAPTURE": "Processed sources/2026-12-05-lambda-ai-pricing.md (124 lines, 5328 bytes) — Lambda AI GPU pricing page with three product tiers: Instances, 1-Click Clusters, and reserved Superclusters. Captured 2026-12-05. New prices effective November 16, 2026 at 00:00 UTC.",
+  "ATOMS_CREATED": "1 — 2-atoms/2026-12-05-lambda-ai-pricing.md with YAML frontmatter (id, type, certainty, sources, links), ## Claim, ## Why It Matters, and ## [FRICTION] section. Links to 3 related atoms: 2026-12-02-lambda-hgx-h100-pricing, 2026-1204-lambda-h100-1cluster-pricing, 2026-11-09-lambda-ai-precio-general.",
+  "ATOMS_EXTENDED": "0 — no existing atoms were modified; a new atom was created from whole cloth.",
+  "FRICTIONS_RAISED": "1 — [FRICTION] block confirming that the Nov 16, 2026 price change completed successfully per the 2026-11-09 atom's prediction, and the 2026-12-05 capture reflects the post-change schema with no discrepancies. Cross-validated against 2026-1204-lambda-h100-1cluster-pricing (same H100 cluster pricing: $6.16/$5.85/$5.54).",
+  "ERRORS": "0 — no errors encountered; source file moved to archive atomically; atom created and linked successfully."
+}

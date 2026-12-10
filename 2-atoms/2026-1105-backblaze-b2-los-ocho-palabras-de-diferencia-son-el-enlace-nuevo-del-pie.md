@@ -1,0 +1,13 @@
+---
+id: 2026-1105-backblaze-b2-los-ocho-palabras-de-diferencia-son-el-enlace-nuevo-del-pie
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-backblaze-b2-storage-pricing.md, sources/2026-11-04-backblaze-b2-storage-pricing.md]
+links: ["[[2026-1105-backblaze-b2-precios-estables-en-seis-capturas-consecutivas]]", "[[2026-1105-backblaze-b2-la-pagina-de-precios-se-sirve-con-un-token-de-frescura-de-campana]]", "[[2026-1104-backblaze-b2-precios-estables-en-cinco-capturas-con-un-render-completo]]"]
+---
+
+## Claim
+El `word_count` de la página de precios de B2 pasa de **1.228** (11-04) a **1.236** (11-05), es decir **+8 palabras**, y esas ocho palabras están **íntegramente** en el enlace nuevo del pie de página: "**Do Not Sell or Share My Personal Information**". La comparación token a token del fichero confirma que no hay **ninguna otra** adición, supresión ni reescritura en el cuerpo: el único cambio de texto es la línea del pie de página que pasa de "Terms and Policies | Privacy | Contact" a "Terms and Policies | Privacy | Contact | Do Not Sell or Share My Personal Information". Los restantes cambios del diff son el `captured:` del frontmatter, el propio `word_count`, el salto de línea final (que el 11-04 no tenía y el 11-05 sí) y **una sola línea** —el enlace escapado del formulario "Contact Sales"—, que cambia de URL completa pero no ocupa más palabras porque sigue siendo un único token.
+
+## Why It Matters
+Este es el **cierre contable exacto** de la sexta captura: los +8 palabras del contador **se agotan por completo** en el enlace legal nuevo, sin residuo. Eso convierte el "sin cambios en la tabla de precios" de una impresión visual en un resultado **verificado por aritmética de tokens**, y explica además por qué el `word_count` es la métrica más informativa del diff para el vault: cuando una captura añade un bloque textual, el delta del contador debe cuadrar exactamente con el texto añadido, y cuando el delta no cuadra (como el caso del `date=` y del `fresh=`, que son cambios **dentro** de un token) el cambio es de otro tipo. La otra lectura útil es de método: el **salto de línea final** que el 11-04 no tenía y el 11-05 sí es el tipo de diferencia que se repite entre capturas y que el propio vault ya sabe clasificar como ruido de render, no como señal (compárese con el mismo patrón en [[2026-1105-backblaze-b2-la-pagina-de-precios-se-sirve-con-un-token-de-frescura-de-campana]], donde el `fresh=` cambia el destino del formulario sin cambiar el número de palabras). En conjunto, la sexta captura queda caracterizada por una **cero en cifras y una unidad en superficie legal**, que es exactamente el perfil de una página estable cuyo catálogo no se mueve pero cuyo marco legal alrededor sí se está completando.

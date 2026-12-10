@@ -20,3 +20,6 @@ El `word_count` declarado en el frontmatter de las capturas del slug **sí coinc
 
 ## Nota de verificación
 Conteo con `tail -n +7 <fichero> | wc -w`: 10-31 → 238, 11-01 → 1.162, 11-02 → 272, 11-04 → 272. `word_count` declarado: 1123, 1162, 272, 272. Enlaces markdown por captura (`grep -c ']('`): 10-31 → 0, 11-01 → 195, 11-02 → 20, 11-04 → 20.
+
+## Actualización 2026-11-05 (quinta coincidencia)
+Fuente: `sources/2026-11-05-azure-architecture-center.md`. La captura del **11-05** declara `word_count: 381` y su cuerpo tiene exactamente **381** palabras (`tail -n +7 | wc -w`): **quinta** coincidencia exacta del slug, y la primera con un valor intermedio (272 → 381 → 1.162). El metadato sigue siendo fiel; lo que cambia es que **el valor ya no es binario** y deja de servir como indicador de "con navegación" vs "sin navegación": el 11-05 tiene 381 palabras y 41 enlaces, con el cuerpo completo del catálogo pero sin navegación. Ver [[2026-1105-azure-architecture-center-el-word-count-381-cuadra-y-revela-un-tercer-modo-de-render]] y [[2026-1105-azure-architecture-center-tercer-modo-de-render-cuerpo-completo-sin-navegacion]].

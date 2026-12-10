@@ -1,0 +1,20 @@
+{
+  "CAPTURE": "Processed /home/haxth3/wiki/0-raw/2026-12-05-clerk-pricing.md (moved to 0-raw/archive/). Source: clerk.com/pricing captured 2026-12-05. 28,293 characters of pricing page content including Hobby/Pro/Business/Enterprise plans, add-ons (B2B Authentication, Protect, Administration, Billing), full price breakdown table, FAQ, and terms.",
+  "ATOMS_CREATED": [
+    "2026-12-05-clerk-mru-pricing-tier.md: MRU pricing tiers (50K included, then 4 volume-discounted tiers at $0.02/$0.018/$0.015/$0.012 per MRU per app) with per-app calculation and gravity for growing apps.",
+    "2026-12-05-clerk-connection-faq-contradiction.md: Structural friction — FAQ says '1 Enterprise connection included' in Pro plan while table says '1 SSO connection included per app' and '1 Directory Sync connection included per app' as separate items. Contradiction persists across 6 consecutive captures (11-04 through 12-05) without resolution.",
+    "2026-12-05-clerk-hobby-gating.md: Hobby plan explicitly gates features via the 'Full price breakdown' table: Remove Clerk branding 'Not included', Social connections 'Up to 3' (not unlimited), SMS codes 'Not included' (per-SMS fees), with Base price $0. Belief that 'Clerk includes all features across all tiers' persists despite table evidence.",
+    "2026-12-05-clerk-sms-pricing.md: SMS authentication at $0.01/SMS for US/Canada, market rate international. Hobby plan does not include SMS; Pro/Business include it with per-SMS fees. Costs can accumulate quickly at scale for international user bases.",
+    "2026-12-05-clerk-startup-discounts.md: Pre-negotiated startup discounts via partners (Stripe Atlas, Y Combinator, etc.) eligible up to 1 year after launch and $5M venture funding. Viral growth billed on MRU (not raw signups); one-month grace period if returning users push past 50K MRUs before moving to Pro plan at published overage rates starting $0.02/MRU/mo.",
+    "2026-12-05-clerk-admin-impersonation.md: Administration add-on free in all plans with 5 impersonations/month; enhanced tier $100/mo (billed annually) or $85/mo billed annually for unlimited impersonations, applied per organization across all apps."
+  ],
+  "ATOMS_EXTENDED": [],
+  "FRICTIONS_RAISED": [
+    "Per-app MRU calculation creates ambiguity for organizations with consolidated billing or shared infrastructure — unclear whether MRU limits roll up across applications or remain strictly partitioned per app.",
+    "FAQ vs table contradiction on connection inclusion has persisted six captures (2026-11-04 through 2026-12-05), marked for human judgment not auto-resolution: FAQ references '1 Enterprise connection' while table lists SSO and Directory Sync as separate connection types with independent inclusion limits.",
+    "Hobby plan feature gating belief endures despite explicit 'Not included' and 'Up to 3' markings in the 'Full price breakdown' table — users who read only feature highlight cards skip the table and retain the misconception that all plans include the same feature set.",
+    "SMS cost uncertainty for international applications — per-SMS fees at market rate can range widely by country and carrier, creating budgeting unpredictability for global apps beyond the $0.01 US/CAN rate.",
+    "Grace period is temporary — one-month buffer after exceeding 50K MRUs, after which overage costs at $0.02/MRU/mo (with volume discounts) apply; cost escalation risk if retention remains high."
+  ],
+  "ERRORS": null
+}

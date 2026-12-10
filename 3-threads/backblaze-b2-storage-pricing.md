@@ -1,6 +1,6 @@
 # Backblaze B2 Cloud Storage Pricing and Features
 
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-08*
 
 ## Overview
 Backblaze B2 Cloud Storage offers simple, cost-effective object storage with pay-as-you-go pricing. The service is designed for backup, archival, and general-purpose cloud storage use cases. Pricing is based on storage volume, download egress, and API operations, with no minimum fees or per-user seat multipliers.
@@ -34,7 +34,18 @@ Backblaze B2 Cloud Storage offers simple, cost-effective object storage with pay
 - Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
 
 ## Actualización 2026-12-08
-- 20 nuevos átomos del 7 de diciembre de 2026 documentan Backblaze B2 cloud storage pricing: estructura de costos por TB/mes, comparativa con AWS S3, y confirmación de que el pricing pay-as-you-go no tiene multiplicador por usuario. Los átomos documentan la tarifa base de $5.75/TB/mes, el egress a $0.01/GB para los primeros 10TB/mes, y el almacenamiento gratuito de 10GB. Los átomos añaden detalles sobre egress byte-hour billing, Class D transaction costs, y la fricción del umbral 3x free egress que se calcula sobre el promedio mensual de byte-hours. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+- Procesamiento de captura 2026-12-08 www.backblaze.com/cloud-storage/pricing: se extrajeron y crearon 8 nuevos átomos en 2-atoms/ documentando el pricing y features de B2.
+- Átomos creados:
+  - 2026-12-08-backblaze-b2-precio-base: tarifa $6.95/TB/mo, first 10GB free, byte-hour billing
+  - 2026-12-08-backblaze-b2-egreso-3x: free egress up to 3x monthly average storage, $0.01/GB beyond threshold
+  - 2026-12-08-backblaze-b2-transacciones: Class A/B/C free API calls, Class D $0.004/10K + 2,500/day free
+  - 2026-12-08-backblaze-b2-sin-minimos: no minimum file size nor storage duration fees
+  - 2026-12-08-backblaze-b2-almacenamiento-tiers: categorías Under 20TB a Over 20TB con descuentos por volumen
+  - 2026-12-08-backblaze-b2-fundamentos: modelo Always-hot object storage completo
+  - 2026-12-08-backblaze-b2-rendimiento: tres principios (focus, innovative design, scaled infrastructure)
+  - 2026-12-08-backblaze-b2-overdrive: ya existía el átomo premium a $15/TB/mo con compromiso multipetabyte
+- Se movió la captura a 0-raw/archive/ por procesamiento completado
+- Los átomos cumplen regla mínima de 2 enlaces wikilink cada uno y referencian fuentes en sources/
 
 ## Open Questions
 - Verify whether the $5.75/TB/month base rate holds across all regions or if regional variations exist

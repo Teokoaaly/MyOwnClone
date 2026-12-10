@@ -1,0 +1,25 @@
+{
+  "ATOMS_CREATED": [
+    "2026-12-02-r2-sin-egress-fees.md",
+    "2026-12-02-r2-s3-compatible-api.md",
+    "2026-12-02-r2-migracion-progresiva.md",
+    "2026-12-02-r2-data-catalog.md",
+    "2026-12-02-r2-workers-api.md",
+    "2026-12-02-r2-sin-blocko-vendor-lockin.md",
+    "2026-12-02-r2-dropin-s3-replacement.md",
+    "2026-12-02-r2-precios-estructura.md"
+  ],
+  "ATOMS_EXTENDED": [
+    "lambda:r2:egress:no-fees",
+    "lambda:r2:api:s3-compatible",
+    "lambda:r2:migration:progressive",
+    "lambda:r2:data-catalog:iceberg",
+    "lambda:r2:workers:native-api",
+    "lambda:r2:vendor:lock-in",
+    "lambda:r2:s3:drop-in-replacement",
+    "lambda:r2:pricing:structure"
+  ],
+  "CAPTURE": "2026-12-02-cloudflare-products-r2",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": []
+}

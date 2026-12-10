@@ -1,0 +1,21 @@
+---
+id: 2026-1105-auth0-home-realm-discovery-incluido-en-essentials-b2b-pero-solo-enterprise-en-b2c
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-auth0-pricing.md]
+links: ["[[2026-1101-auth0-enterprise-contact-us-sla-y-30-dias-de-logs]]", "[[2026-1104-auth0-self-service-sso-incluido-en-b2b-essential-y-professional]]", "[[2026-1101-auth0-b2b-essentials-escala-por-mau]]", "[[2026-1103-auth0-organizaciones-5-en-free-y-10-en-essentials]]"]
+---
+
+## Claim
+La fila "**Home Realm Discovery**" del feature matrix de Auth0 es "**Not available | Not available | Not available | Included**" en **B2C** (Free / Essentials / Professional / Enterprise) pero "**Not available | Included | Included | Included**" en **B2B**: es decir, **Home Realm Discovery entra en el plan de entrada B2B de $150/mes** y no existe en ningún plan de consumo. La fila contigua "Long Lived Sessions" es **idéntica en ambas columnas** ("Not available" en Free, Essentials y Professional; "Included" solo en Enterprise), así que no es parte de la divergencia B2C/B2B.
+
+## Why It Matters
+Home Realm Discovery es la capacidad que permite a un usuario **elegir a qué IdP se autentica** (Okta, Entra, Google Workspace) desde una única pantalla de login en lugar de tener una URL por cliente — es decir, es la pieza de UX que convierte una lista de IdPs en un "login único" multi-tenant. Su collegiate en el plan de $150 es un argumento a favor de la tesis que el vault ya sostiene: **la prima B2B de Auth0 no es un recargo por features genéricas, es la compra del enterprise real** — Self-Service SSO desde Essentials ([[2026-1104-auth0-self-service-sso-incluido-en-b2b-essential-y-professional]]), organizations ilimitadas frente a 10 ([[2026-1103-auth0-organizaciones-5-en-free-y-10-en-essentials]]) y ahora HRD, mientras que el plan de consumo de $35 se queda sin las tres cosas. La consecuencia operativa es una regla de selección de plan que se puede escribir sin ambigüedad: **todo lo que una fila del feature matrix marca "Included" en la columna B2B y "Not available" en la B2C es exactamente el conjunto de razones por las que un producto corporativo paga la prima B2B**, y en esta página ese conjunto son 7 filas de 65.
+
+## [FRICTION]
+> [[2026-1101-auth0-enterprise-contact-us-sla-y-30-dias-de-logs]] (escrita el 2026-11-01) enumera, entre las features del plan Enterprise, "**Home Realm Discovery**" y "**Long Lived Sessions**", presentándolos como parte del paquete Enterprise de precio "Contact us".
+> Este átomo presiona esa creencia en un punto concreto: **Home Realm Discovery no es una feature de Enterprise**, sino de **B2B Essentials** ($150/mes), porque su fila dice "Not available | Included | Included | Included" en la matriz B2B. Lo que sí es exclusivo de Enterprise en ambas columnas es "Long Lived Sessions" (y el resto del bloque que la matriz marca "Included" solo en Enterprise: Auth0 Dashboard SSO, Continuous Session Protection, Private Key JWT, Home Realm Discovery en B2C, etc.).
+> Ambas no pueden ser completamente correctas: o el plan Enterprise es el único con Home Realm Discovery —y entonces B2B Essentials no da HRD—, o B2B Essentials incluye HRD y el átomo viejo trasladó una feature de B2B Essentials al plan Enterprise. El material favorece la segunda lectura: la matriz del 11-05 es completa y el feature matrix B2B es explícito, mientras que el átomo viejo se apoyaba en una tarjeta de plan sin matriz — de hecho su propia nota de verificación dice que su render "no incluye el feature matrix" y que, por tanto, "no puede re-verificar" la lista de la columna Enterprise. Marcado para juicio humano, no auto-resuelto: el átomo viejo conserva su `Claim` sin reescribir, y el resto de su enumeración (SLA 99,99 %, 30 días de logs, 8 event streams, 30 Actions + Forms, Private Key JWT) queda intacto.
+
+## Nota de verificación
+Filas leídas literalmente de `sources/2026-11-05-auth0-pricing.md`: "Home Realm Discovery" línea 406 (matriz B2C) y línea 510 (matriz B2B); "Long Lived Sessions" línea 407 (B2C) y línea 511 (B2B). El precio de $150/mes es la fila 500 MAU de "B2B Base Price by MAUs (monthly)" (línea 260). La cifra de 65 filas por matriz y las 7 divergentes se obtuvieron por comparación programática de las dos matrices de esta misma fuente.

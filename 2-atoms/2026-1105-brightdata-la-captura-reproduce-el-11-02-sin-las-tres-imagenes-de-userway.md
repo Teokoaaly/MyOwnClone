@@ -1,0 +1,23 @@
+---
+id: 2026-1105-brightdata-la-captura-reproduce-el-11-02-sin-las-tres-imagenes-de-userway
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-brightdata-pricing.md]
+links: ["[[2026-1105-brightdata-el-render-alterna-y-el-estado-degradado-ya-no-es-el-mayoritario]]", "[[2026-1104-brightdata-el-render-de-imagenes-alterna-y-la-captura-pierde-los-doce-logos]]", "[[2026-1104-brightdata-dos-rutas-de-captura-producen-distinto-texto-de-la-misma-pagina]]"]
+---
+
+## Claim
+La captura del **2026-11-05** es un **tercer render distinto** del slug, que no coincide ni con el del 11-04 ni con el del 11-02: resuelve las 55 imágenes de `media.brightdata.com` (como el 11-02) pero **no trae las tres imágenes del widget de accesibilidad `cdn.userway.org`** (que el 11-02 sí traía, en las líneas 7, 9 y 11, antes del "Accessibility Menu"). El `diff` entre `sources/2026-11-02-brightdata-pricing.md` y `sources/2026-11-05-brightdata-pricing.md` reduce la captura a exactamente cuatro diferencias: la línea `captured:`, la línea `word_count:` (750 → 743), el **bloque de cinco líneas del widget de accesibilidad** (7 palabras: `![Spinner: White decorative]` ×2 y `![](…)`) y una línea en blanco. El resto del cuerpo —las ocho fichas, los ocho "See Pricing", los 21 `youtube.com/embed/`, las 55 URLs de imagen y los nombres de los siete testimonios— es **idéntico al del 11-02**.
+
+## Why It Matters
+La degradación de imágenes que el vault venía registrando **no es un único evento sino dos capas independientes**. El 11-04 perdió las dos cosas a la vez (SVG inline vacío *y* widget de accesibilidad ausente) y eso hizo parecer que eran una sola avería del render. El 11-05 **separa las dos**: la capa de contenido de `media.brightdata.com` se recupera intacta mientras el widget de accesibilidad sigue sin aparecer. Es decir, **resolver imágenes no es una operación atómica**: un pipeline puede tener las 55 URLs resueltas y aun así estar ante una captura que perdió el bloque de accesibilidad del encabezado.
+El recuento de palabras lo confirma con una aritmética limpia: el `word_count` declarado del 11-05 es **743** y el cuerpo tiene **743** palabras reales; el del 11-02 es **750** y su cuerpo tiene **750**. La diferencia de **7 palabras es exactamente el bloque de `cdn.userway.org`**, lo que da una regla operativa verificable: **en esta serie, `word_count` − palabras reales = 0 siempre, y la diferencia entre dos capturas está siempre explicada por líneas de imagen**, no por texto oculto.
+Para el agregador, esto significa que la diferencia entre dos capturas de esta página debe medirse **por bloques de imagen, no por "cambió o no cambió"**: hay al menos tres estados observables (SVG vacío / URLs resueltas / URLs resueltas sin widget) y ninguno de ellos toca el texto.
+
+## [FRICTION]
+> [[2026-1104-brightdata-el-render-de-imagenes-alterna-y-la-captura-pierde-los-doce-logos]] (escrita el 2026-11-04) presenta la pérdida de las tres imágenes de `cdn.userway.org` **junto con** el retorno del SVG inline vacío, como dos efectos de una misma degradación del render ("la captura del 11-04 tampoco trae las tres imágenes del widget de accesibilidad que sí aparecían al principio de la del 11-02").
+> Esta nota presiona esa lectura porque la captura del **2026-11-05 desmiente la bundling**: la capa de `media.brightdata.com` se recupera **completa e idéntica al 11-02** mientras el widget de accesibilidad sigue ausente. Ambas no pueden ser completamente correctas: o la pérdida del widget estaba causalmente atada a la degradación del SVG —y el 11-05 la desmiente—, o son dos capas que se degradan por separado. Marcado para juicio humano, no auto-resuelto.
+> Nota: el átomo viejo no se modifica; su afirmación sobre la **alternancia** del render queda corroborada por [[2026-1105-brightdata-el-render-alterna-y-el-estado-degradado-ya-no-es-el-mayoritario]].
+
+## Nota de verificación
+Verificado con `diff` literal entre los ficheros del 11-02 y el 11-05 (4 bloques de diferencia: `captured:`, `word_count:`, bloque userway de 5 líneas, una línea en blanco) y con `diff` entre las 55 URLs `media.brightdata.com` de ambos ficheros (sin diferencias). Recuentos del 11-05: `cdn.userway.org` = **0** (3 en el 11-02), `data:image/svg+xml` = **0**, `media.brightdata.com` = **55**, `youtube.com/embed/` = **21**, `See Pricing](https` = **8**. Palabras reales del cuerpo (`tail -n +7 | wc -w`): 743 en el 11-05, 750 en el 11-02. La captura **no** publica: si el widget de accesibilidad reappeared por una decisión del sitio o del serializador, ni qué otras secciones de accesibilidad podrían perderse sin que el texto lo delate.

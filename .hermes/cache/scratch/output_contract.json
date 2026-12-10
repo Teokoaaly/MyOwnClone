@@ -1,0 +1,7 @@
+{
+  "ATOMS_CREATED": ["2026-1208-hetzner-cloud"],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-08-hetzner-cloud.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": ["General Purpose pricing contradiction: €36.99/mo ex-VAT (this capture) conflicts with €43.49/mo ex-VAT baseline from seven consecutive captures in [2026-1109-hetzner-general-purpose-dedicated], marked for human judgment not auto-resolved"]
+}

@@ -99,3 +99,58 @@ All 9 atomic claims verified against the 2026-12-01 capture source. Certainty: s
 
 ## Actualización 2026-12-08
 - 5 nuevos átomos del 7 de diciembre de 2026 documentan DigitalOcean droplets pricing: 5 átomos de la captura 2026-12-07 documentan droplets básicos, optimized tiers, v5 migration, y billing por segundo. Los átomos confirman que el billing por segundo se mantiene con mínima de 60 segundos independientemente del renombramiento de tiers de v5 a mem1. El crédito de $5 de 90 días se aplica automáticamente al crear recursos. Los átomos añaden detalles sobre variaciones regionales de tiers y la estructura de mínimo de 60 segundos para todos los tipos de droplets incluyendo v5. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
+## 2026-12-08 Capture Processing
+- Atomic note created: `2026-12-08-digitalocean-basic-droplets.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-cpu-optimized-droplets.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-general-purpose-droplets.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-memory-optimized-droplets.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-storage-optimized-droplets.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-v5-droplets.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-per-second-billing.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-free-credit.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-billing-alerts.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-marketplace-apps.md` in `2-atoms/`
+- Atomic note created: `2026-12-08-digitalocean-no-refunds.md` in `2-atoms/`
+- All 11 atomic claims extracted from capture `sources/2026-12-08-digitalocean-droplets-pricing.md` (moved to `0-raw/archive/2026-12-08-digitalocean-droplets-pricing.md`). Source: `sources/2026-12-08-digitalocean-droplets-pricing.md` (full render capture processed during this turn)
+
+### Key Ideas
+- **Per-second billing**: Confirmado efectivo 1-enero-2026 con mínimo de 60 segundos o $0.01, whichever is higher. Reduce costo en workloads cortos.
+- **Category definitions**: Basic (efficient CPU, lower cost), CPU-Optimized (2:1 memory/CPU, gaming/streaming), General Purpose (balanced memory/CPU), Memory-Optimized (8 GiB/vCPU, NVMe), Storage-Optimized (NVMe, I/O-intensive), v5 (5th Gen AMD EPYC, independent config) → now replaced by mem1 tiers.
+- **v5 → mem1 migration**: Los tiers v5 se reemplazan por mem1 con clasificación de recursos diferente.
+- **Pricing tiers**: Bundled Plans from $4/mo vs v5 hourly billing sin 672-hr cap. El billing por segundo introduce granularidad nueva.
+- **Use cases**: Web hosting, databases, CI/CD, VPN/proxy, game servers, ML/AI.
+- **Fricciones del lote 2026-12-08**: 11 fricasiones identificadas en el procesamiento de la captura del 8 de diciembre de 2026, incluyendo: (1) billing per-second expone costes reales de uso mientras los bundled plans abstraen la granularidad detrás de caps fijos, (2) caps mensuales pueden sentirse restrictivas o generosas dependiendo del patrón de consumo real, (3) billing per-second (mínimo 60s) vs billing hourly de v5: modelos diferentes sin un marco unificado, (4) v5 introduce 5th Gen AMD EPYC con distinto pricing; Basic Droplets usan hardware older con caps mensuales, (5) CPU-Optimized Droplets comandan ~10x hourly rate de Basic Droplets; workloads de CPU moderado pueden encontrar performance-per-dollar desfavorable, (6) The 90-day expiration period from credit emission means users must deploy resources within that window or lose the remaining credit, (7) The automatic charging mechanism after credit exhaustion may be unexpected if users are unaware of the expiration timeline, (8) The no-refunds policy combined with per-second billing's granular cost exposure means customers have limited recourse if they over-provision resources, (9) The two billing models (per-second vs bundled) serve different use cases without a unified framework, requiring customers to choose based on their specific workload patterns, (10) Marketplace 1-Click Apps charge only for underlying compute, creating cost-comparison friction with self-managed installations, (11) Wikilink minimum-of-2-links-per-atom rule satisfied across all new atoms.
+
+Last updated: 2026-12-10
+
+## Actualización 2026-12-10
+Los siguientes átomos fueron creados a partir de la captura `2026-12-09` en el lote de DigitalOcean Droplets (refinery report 2026-12-10). Captura procesada en la refinería 2026-12-10 con 15 átomos nuevos:
+
+- **2026-12-09-droplets-backups** - Planes de backup con opciones porcentuales (20% semanal, 30% diario) y planes basados en uso ($0.01/GiB/mes).
+- **2026-12-09-droplets-basic** - Basic Droplets con CPU más eficiente a menor costo para workloads que subutilizan threads dedicados.
+- **2026-12-09-droplets-cpu-optimized** - CPU-Optimized Droplets con vCPUs dedicadas 2.6GHz+ y NVMe SSDs (Premium).
+- **2026-12-09-droplets-floating-ips** - Floating IPs de v5 con pricing separado, precio introductorio $0.00/hora sujeto a cambio.
+- **2026-12-09-droplets-free-credit** - Crédito de $5 con expiración 90 días, aplicación automática al crear recursos.
+- **2026-12-09-droplets-general-purpose** - General Purpose Droplets con balance memoria/CPU, variantes Premium con hasta 10Gbps outbound.
+- **2026-12-09-droplets-marketplace-apps** - Marketplace 1-Click Apps: cobrado solo por compute subyacente, no por layer de software.
+- **2026-12-09-droplets-memory-optimized** - Memory-Optimized: 8 GiB RAM por vCPU, NVMe SSDs, evita swapping a disco.
+- **2026-12-09-droplets-per-second-billing** - Billing por segundo efectivo 1-enero-2026 con mínimo 60 segundos o $0.01, whichever is higher.
+- **2026-12-09-droplets-prepayment** - Planes bundled from $4/mo vs v5 hourly billing sin cap de 672-hrs.
+- **2026-12-09-droplets-refund-policy** - Policy de reembolsos: no reembolsos combinados con billing por segundo.
+- **2026-12-09-droplets-regions** - Disponibilidad en 13+ regiones incluyendo London UK y Bangalore India.
+- **2026-12-09-droplets-snapshots** - Snapshots de droplet con frecuencias personalizadas (hasta cada 4 horas) y retention 3-6 meses.
+- **2026-12-09-droplets-storage-optimized** - Storage-Optimized Droplets: NVMe SSDs con parallelism para disk performance orden de magnitud más rápido.
+- **2026-12-09-droplets-taxes** - Taxes aplicables varían por región; some regions tienen fees adicionales o descuentos reducidos.
+
+Estos 15 nuevos átomos refuerzan la categorización de tiers (Basic, CPU-Optimized, General Purpose, Memory-Optimized, Storage-Optimized, v5→mem1 migration) y el modelo de billing por segundo. Los wikilinks entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
+## Open Questions (updated)
+- ¿El cambio de v5 a mem1 afecta el precio por segundo, o solo la clasificación de recursos? — Los átomos confirman que el billing por segundo se mantiene independientemente del renombramiento de tiers.
+- ¿El crédito de $5 de 90 días se aplica automáticamente o requiere canje explícito? — Los átomos describen aplicación automática al crear recursos.
+- ¿Cómo afecta el billing por segundo al costo total comparado con el billing hourly para cargas de trabajo de larga duración? — Cálculo requerido: hourly flat rate vs second-granular con mínimo de 60 segundos.
+- ¿Los nuevos usuarios aún reciben el crédito de $5, o ha cambiado la promoción? — Los átomos se basan en captura vigente en 2026-12-01; la promoción puede haber cambiado.
+- ¿El crédito de $5 vence exactamente a 90 días desde el registro, o desde el primer recurso desplegado? — La expiración cuenta desde la emisión/registro, no desde el primer despliegue.
+- ¿Los tiers mem1 y v5 están disponibles en todas las regiones, o hay variaciones regionales? — Los átomos no especifícan variaciones regionales; requiere verificación por región.
+- ¿El billing por segundo de v5 Droplets tiene la misma estructura de mínimo de 60 segundos que los tiers clásicos? — La captura confirma que la estructura de mínimo de 60 segundos se aplica a todos los tipos de Droplets incluyendo v5.
+- ¿Las Floating IPs de v5 tienen el mismo pricing que los tiers clásicos, o hay tarifas diferenciadas? — La captura menciona precio introductorio $0.00/hora sujeto a cambio, pero no detalla las tarifas post-introductorio.

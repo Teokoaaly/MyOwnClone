@@ -1,0 +1,13 @@
+---
+id: 2026-1105-twilio-el-titular-break-even-fast-reaparece-por-tercera-vez
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-twilio-sms-pricing.md]
+links: ["[[2026-1104-twilio-el-titular-vuelve-al-del-1-de-noviembre-tras-el-del-2-y-3]]", "[[2026-1104-twilio-el-titular-sin-contratos-choca-con-la-seccion-de-compromiso-anual]]", "[[2026-1102-twilio-precio-estable-entre-capturas-del-1-y-2-de-noviembre]]"]
+---
+
+## Claim
+El titular de la página de precios de Twilio vuelve a ser, en la captura del **2026-11-05**, **"SMS and RCS pricing built to break even fast"** con el subtítulo *"Only pay for what you use and unlock volume discounts that scale automatically, so your margins improve as your reach does."* y el CTA *"Start building today. No credit card required."* Con esto la variante de copy queda repartida **3–3** en las seis capturas: variante A (*"Transparent, scalable, usage-based pricing for Twilio SMS and RCS"* / *"Don't get stalled by contracts, capacity planning, and rigid price models."* / *"Start building with SMS and RCS quickly. No credit card required."*) el 11-01 y el 11-04; variante B el 11-02, el 11-03 y el 11-05. El `diff` entre `sources/2026-11-04-twilio-sms-pricing.md` y `sources/2026-11-05-twilio-sms-pricing.md` no toca **ninguna** cifra: los cambios se limitan al bloque de cabecera (titular, subtítulo, CTA), la URL de la primera imagen hero y el salto de línea final. Nota de fidelidad: el `word_count` del frontmatter **sigue siendo 2212** en ambas capturas; el 15959→15953 que registra el orquestador es el **tamaño en bytes**, no el recuento de palabras.
+
+## Why It Matters
+Confirma con una sexta muestra lo que el átomo del 11-04 solo hacía sospechar ([[2026-1104-twilio-el-titular-vuelve-al-del-1-de-noviembre-tras-el-del-2-y-3]]): la alternancia **no es una reescritura de la página, es una rotación de variantes**. Tres consecuencias operativas. (1) El titular **no sirve como señal de cambio de precio**: la captura del 11-05 es la primera en tres días que trae un titular ya visto, y aun así ninguna tabla se movió. (2) El juego de subtítulos importa más que el titular: la variante B **no dice "sin contratos"**, sino que promete **descuentos por volumen que escalan automáticamente** — un compromiso distinto y verificable contra el cuerpo de la página (ver [[2026-1105-twilio-el-subtitulo-promete-descuentos-automaticos-que-la-pagina-no-publica]]). (3) La regla de seguimiento ya escrita en [[2026-1102-twilio-precio-estable-entre-capturas-del-1-y-2-de-noviembre]] —"la señal de que cambió el precio es la cifra"— queda validada por sexta vez.

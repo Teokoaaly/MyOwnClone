@@ -1,0 +1,7 @@
+{
+  "CAPTURE": "Processed Auth0 pricing page capture (2026-12-06). Source was Auth0 pricing page at https://auth0.com/pricing. Capture contained 4 pricing tiers (Free, Essentials, Professional, Enterprise) plus add-ons (AI Identity, Fine-Grained Authorization, Adaptive MFA, Private Cloud, HIPAA/PCI compliance, etc.) and special programs (Startups, Nonprofits). Capture moved from 0-raw/ to 0-raw/archive/ after processing.",
+  "ATOMS_CREATED": ["2026-12-06-auth0-free-plan", "2026-12-06-auth0-essentials-plan", "2026-12-06-auth0-professional-plan", "2026-12-06-auth0-enterprise-plan", "2026-12-06-auth0-add-ons", "2026-12-06-auth0-ai-identity", "2026-12-06-auth0-private-cloud", "2026-12-06-auth0-adaptive-mfa", "2026-12-06-auth0-fine-grained-auth", "2026-12-06-auth0-hipaa-pci", "2026-12-06-auth0-startups-nonprofits", "2026-12-06-auth0-m2m-tokens", "2026-12-06-auth0-pricing-tiers"],
+  "ATOMS_EXTENDED": ["2026-12-06-auth0-free-plan-25k-mau", "2026-12-06-auth0-essentials-35usd", "2026-12-06-auth0-professional-240usd", "2026-12-06-auth0-enterprise-tier"],
+  "FRICTIONS_RAISED": ["2026-12-06-auth0-free-plan", "2026-12-06-auth0-essentials-plan", "2026-12-06-auth0-add-ons", "2026-12-06-auth0-adaptive-mfa", "2026-12-06-auth0-fine-grained-auth"],
+  "ERRORS": []
+}

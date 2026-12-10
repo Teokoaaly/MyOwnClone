@@ -1,0 +1,25 @@
+{
+  "CAPTURE": "2026-12-05-workos-pricing.md → processed into 10 atomic notes on WorkOS pricing structure (AuthKit, SSO, Directory Sync, Audit Logs, Radar, Custom Domain, Pay as you go, Annual Credits, Support SLAs, Why WorkOS enterprise)",
+  "ATOMS_CREATED": 10,
+  "ATOMS_EXTENDED": 0,
+  "FRICTIONS_RAISED": 1,
+  "ERRORS": null,
+  "ATOMS": [
+    "2026-12-05-workos-authkit-pricing.md",
+    "2026-12-05-workos-sso-pricing.md",
+    "2026-12-05-workos-directory-sync-pricing.md",
+    "2026-12-05-workos-audit-logs-pricing.md",
+    "2026-12-05-workos-radar-pricing.md",
+    "2026-12-05-workos-custom-domain-pricing.md",
+    "2026-12-05-workos-pay-as-you-go.md",
+    "2026-12-05-workos-annual-credits.md",
+    "2026-12-05-workos-support-slas.md",
+    "2026-12-05-workos-why-enterprise.md"
+  ],
+  "FRICTION_BLOCKS": [
+    {
+      "atom": "2026-12-05-workos-support-slas.md",
+      "summary": "Nov 2026 atoms ambiguously placed 'Quarterly architecture review' and 'End-user configuration support' across Scale/Enterprise; Dec 2026 capture clarifies both appear exclusively under Enterprise, resolving the ambiguity without contradiction."
+    }
+  ]
+}

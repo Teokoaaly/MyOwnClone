@@ -1,0 +1,21 @@
+---
+id: 2026-1105-hetzner-la-divergencia-interna-del-carrusel-vuelve-pero-solo-en-dos-familias
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-hetzner-cloud.md]
+links: ["[[2026-1104-hetzner-max-mo-vuelve-a-negativo-el-cero-del-11-03-no-se-repite]]", "[[2026-1105-hetzner-el-techo-max-mo-se-dispara-un-orden-de-magnitud]]", "[[2026-1102-hetzner-techo-max-mo-de-cada-familia-varia-entre-capturas]]", "[[2026-1103-hetzner-cinco-capturas-estabilidad-catalogo-vs-widgets-dinamicos]]"]
+---
+
+## Claim
+La captura del **2026-11-05** vuelve a mostrar **divergencia interna entre las dos repeticiones del carrusel de planes**, pero solo en **dos de las tres familias**: Cost-Optimized renderiza **€ -344.90** en la primera repetición y **€ -344.92** en la segunda; Regular Performance renderiza **€ -373.98** y **€ -374.00**; General Purpose renderiza **€ -2,506.74** en **ambas**, idéntico. El 2026-11-04, en cambio, mostraba las dos repeticiones **coincidentes** en las tres familias (€ -27.93 / € -30.33 / € -203.90). El patrón histórico de divergencia interna por último céntimo (General Purpose € -226.48 vs € -226.50 el 10-31; € -199.05 vs € -199.07 el 11-02) reaparece en 11-05 **pero desplazado a las familias de recursos compartidos** y con la familia dedicada como la única que coincide.
+
+## Why It Matters
+Añade el matiz que faltaba al marco de estabilidad del vault: **ni la coincidencia ni la divergencia interna del widget es una propiedad estable** — el 11-04 coincidencia en las tres familias, el 11-05 coincidencia solo en la dedicada. La consecuencia práctica es restrictive y ya conocida: **la divergencia interna no sirve como prueba de nada**. No demuestra que el valor se calcule en cliente (porque el 11-04 renderiza la misma cifra dos veces) ni que venga del servidor (porque el 11-05 renderiza cifras distintas dos veces en la misma página y en la misma fracción de segundo de la captura). Lo único que la serie sostiene es lo que ya afirmaba el marco de dos capas ([[2026-1103-hetzner-cinco-capturas-estabilidad-catalogo-vs-widgets-dinamicos]]): **el valor del techo cambia entre capturas y no admite lectura monetaria**, por lo que el único material citable sigue siendo el "starting from" de cada familia. Y para el pipeline: **no se puede usar "las dos apariciones del bloque difieren" como señal de que el widget es calculado en cliente**, ni usar "coinciden" como señal de que el dato es de servidor.
+
+## [FRICTION]
+> [[2026-1104-hetzner-max-mo-vuelve-a-negativo-el-cero-del-11-03-no-se-repite]] (escrita hace 2 días) afirma, como advertencia para el pipeline, que "el widget **no garantiza ni siquiera divergencia interna**, así que no se puede usar 'las dos apariciones difieren' como prueba de que el valor es calculado en cliente; solo se puede afirmar que **el valor cambia entre capturas**".
+> Este átomo **confirma** esa advertencia y le añade el dato que la hace más fuerte: la divergencia interna **vuelve** en el 11-05, pero **de forma selectiva** (dos familias divergen, la tercera no). Es decir, ni siquiera el patrón "divergen todas" ni "coinciden todas" es estable: la única regla que sobrevive siete capturas es "el valor no es citable". La lectura de ese átomo viejo queda reforzada, no sustituida.
+> La tensión que queda abierta: si el valor fuera un dato de servidor, el render debería ser idéntico en las dos repeticiones de la misma página; si fuera puramente aleatorio en cliente, sería improbable que las dos repeticiones coincidan exactamente en General Purpose dos veces seguidas (11-04 en las tres familias, 11-05 en la dedicada). Ninguna de las dos hipótesis puras encaja. Marcado para juicio humano, no auto-resuelto.
+
+## Nota de verificación
+Transcripción literal de la captura del 2026-11-05: primera repetición "€ -344. / 90 / max/mo." y "€ -373. / 98 / max/mo." y "€ -2,506. / 74 / max/mo."; segunda repetición "€ -344. / 92 / max/mo." y "€ -374. / 00 / max/mo." y "€ -2,506. / 74 / max/mo.". La comparación con el 11-04 (ambas repeticiones en € -27.93 / € -30.33 / € -203.90) se ha hecho sobre los ficheros de `sources/`. La divergencia es de **2 céntimos** en las dos familias compartidas y nula en la dedicada; el texto de la página no explica esta asimetría y no hay ninguna nota que la acompañe.

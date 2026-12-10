@@ -1,0 +1,16 @@
+---
+id: 2026-1105-aiven-precios-sla-y-regiones-identicos-por-sexta-captura-consecutiva
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-aiven-pricing.md]
+links: ["[[2026-1104-aiven-la-captura-vuelve-a-ser-completa-e-identica-a-la-del-11-02]]", "[[2026-1103-aiven-precios-pitr-y-nubes-estables-en-cuatro-capturas-consecutivas]]", "[[2026-1102-aiven-sla-99-99-solo-desde-el-plan-startup]]"]
+---
+
+## Claim
+La captura del 2026-11-05 de `aiven.io/pricing` (2.582 palabras) es **idéntica en todos los datos de precio, SLA, almacenamiento, PITR y cobertura a la del 2026-11-04**: el único delta de texto es una etiqueta de navegación (`Aiven DataHub` → `Aiven for DataHub`), que no aparece en ninguna tabla de precios. Por sexta captura consecutiva se repiten: escalera **Free $0/month / Developer $5/month / Hobbyist starting from $12/month ($0.02/hour) / Startup starting from $75/month ($0.10/hour) / Business starting from $180/month ($0.25/hour) / Premium starting from $270/month ($0.37/hour)**, con "View 7 plans" en los tres últimos; almacenamiento **1 GB / 8 GB / 8 GB / 80 GB-11 TB**; PITR **"Single backup only for disaster recovery"** en Free-Developer-Hobbyist y **2 / 14 / 30 días** en Startup-Business-Premium; **99.99% uptime SLA solo desde Startup**; HA desde Business ("Everything in Startup, plus high availability") y segundo nodo standby en Premium ("Everything in Business, plus a second standby node"); dynamic disk sizing "Available at an additional cost" desde Startup; soporte "Support via documentation" en Free y "Support through email with best-effort responses during the same or next business day" desde Developer; y el mismo selector de **seis nubes** (AWS, DigitalOcean, Google Cloud, Microsoft Azure, OVH, UpCloud) y **nueve regiones** (blr, sgp, tor, fra, lon, ams, syd, nyc, sfo).
+
+## Why It Matters
+Es la **sexta** corroboración de que la escalera de precios de Aiven es un dato estable y citable, no una foto de un día: cualquier comparación de TCO del vault puede congelar estos números sin margen de ruido. Convierte [[2026-1103-aiven-precios-pitr-y-nubes-estables-en-cuatro-capturas-consecutivas]] (que sólo cubría cuatro capturas y definía la del 11-03 como "versión canónica mínima") en una tendencia de **seis capturas idénticas**, y confirma que la "versión canónica" que aquel átomo señalaba era en realidad una reducción de render, tal como documenta [[2026-1104-aiven-la-captura-vuelve-a-ser-completa-e-identica-a-la-del-11-02]]. Operativamente, el umbral de SLA y PITR sigue costando **$75/mes de entrada** (más de 18× el límite de ≤ €4/mes del hilo `escala-de-hosting-barato-y-el-limite-de-4-euros`), y el escalón de disponibilidad es el mismo que fija [[2026-1102-aiven-sla-99-99-solo-desde-el-plan-startup]].
+
+## [FRICTION]
+> [[2026-1102-aiven-disponibilidad-de-nube-y-region-por-plan]] afirma en un mismo átomo que "las regiones listadas en la página son **diez**" y a continuación enumera **nueve** códigos. La captura del 2026-11-05, en render completo, vuelve a listar **nueve** (blr, sgp, tor, fra, lon, ams, syd, nyc, sfo) sin corregir el recuento. Ambas no pueden ser completamente correctas: o el "diez" es un error de conteo ya congelado en el átomo viejo, o existe una décima región no renderizada en el selector. Marcado para juicio humano, no auto-resuelto.

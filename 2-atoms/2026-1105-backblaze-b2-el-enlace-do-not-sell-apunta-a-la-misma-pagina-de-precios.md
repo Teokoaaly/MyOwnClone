@@ -1,0 +1,16 @@
+---
+id: 2026-1105-backblaze-b2-el-enlace-do-not-sell-apunta-a-la-misma-pagina-de-precios
+type: atom
+certainty: tentative
+sources: [sources/2026-11-05-backblaze-b2-storage-pricing.md]
+links: ["[[2026-1105-backblaze-b2-aparece-la-opcion-do-not-sell-or-share-en-el-pie]]", "[[2026-1104-backblaze-b2-render-completo-restaurado-resuelve-la-friccion-del-11-03]]", "[[2026-1105-backblaze-b2-precios-estables-en-seis-capturas-consecutivas]]"]
+---
+
+## Claim
+En la captura del **2026-11-05**, el enlace de pie "**Do Not Sell or Share My Personal Information**" tiene como destino literal `https://www.backblaze.com/cloud-storage/pricing#`: es decir, **un fragmento (`#`) de la propia página de precios**, no una página separada de "do not sell" ni un destino distinto del catálogo. La captura no contiene ninguna otra URL asociada a ese mecanismo de opt-out, ningún procedimiento, plazo ni formulario. La misma captura, además, muestra que el pie ya enlazaba "Privacy" a `https://www.backblaze.com/company/policy/privacy`, que es un destino distinto y sí corporativo.
+
+## Why It Matters
+El texto del enlace **promete una superficie jurídica que la propia captura no permite verificar**: el rótulo es el que exige un mecanismo CCPA-style de opt-out, pero el href renderizado no lleva a ninguna página donde ese mecanismo se describa. Esto obliga a separar dos cosas que la captura de por sí confunde: **la existencia de la etiqueta** (hecho, sólido, ya registrado en [[2026-1105-backblaze-b2-aparece-la-opcion-do-not-sell-or-share-en-el-pie]]) y **la existencia de un mecanismo de opt-out utilizable** (no verificable con este material). La lectura más probable —y por eso el átomo es `tentative`— es que el enlace real de la web esté gestionado por JavaScript o apunte a un destino que el extractor de markdown no captura, igual que el pie del 11-04 ya perdía el `user_forms.htm` en unas capturas y lo mostraba en otras; pero el vault **no debe citar esta captura como prueba de que Backblaze ofrece un opt-out efectivo**, solo como prueba de que la etiqueta está publicada en el catálogo. La consecuencia práctica para el hilo de almacenamiento barato es de una frase: si un cliente B2 necesita la garantía de no venta de datos, esta página **no basta**; hay que ir a la política de privacidad corporativa (`backblaze.com/company/policy/privacy`), que es el único destino real que la captura documenta.
+
+## [FRICTION]
+> [[2026-1104-backblaze-b2-render-completo-restaurado-resuelve-la-friccion-del-11-03]] (escrita el 2026-11-04) afirmaba que la captura del 11-04 era un renderizado completo cuyo "pie de página con enlaces" quedaba **re-verificado** e idéntico al del 11-02. La captura del 11-05 **no desmiente** ese átomo (el pie del 11-04 era efectivamente el que se vio), pero **presiona su lectura de "página completa"**: el pie de una página de precios no es una capa estática —en una sola semana gana un enlace legal nuevo cuyo href apunta a un fragmento de la propia página—. Ambas afirmaciones —"el pie está verificado como conjunto estable" y "el pie sigue cambiando"— no pueden ser simultáneamente ciertas si "verificado" se entiende como "fijo"; lo que queda verificado es el **contenido**, no el **conjunto de entradas del pie**. Marcado para juicio humano, no auto-resuelto.

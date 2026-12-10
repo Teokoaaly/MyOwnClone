@@ -14,3 +14,6 @@ Es el argumento de venta explícito de WorkOS para el cliente corporativo y defi
 
 ## Nota de verificación
 Literal "vs $100 to build it yourself" bajo los bloques "### Single Sign-On" y "### Directory Sync" de sources/2026-11-03-workos-pricing.md, en ambos casos tras el total estimado y antes del CTA "Unlock annual discounts... / Schedule a call". La comparación de importes con el primer tramo ($125) y el segundo ($100) de la escalera es lectura operativa de este átomo.
+
+## Actualización 2026-11-05
+La sexta captura del slug (2026-11-05) **vuelve a imprimir el ancla en ambos bloques** (línea 151 en SSO y 254 en Directory Sync), por lo que es el **tercer volcado crudo consecutivo** que lo hace (11-03: 83 y 131; 11-04: 150 y 253; 11-05: 151 y 254). El volcado crudo del **10-31** solo lo traía en Directory Sync (195) y las capturas condensadas del 11-01 y 11-02 no lo traían en ninguna forma. La lectura operativa de este átomo —**la primera conexión a $125 supera el ancla de $100**— no se ve afectada. Ver [[2026-1105-workos-el-ancla-vs-100-to-build-it-yourself-aparece-en-ambos-bloques-en-tres-capturas-consecutivas]].

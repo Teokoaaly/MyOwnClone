@@ -1,0 +1,27 @@
+{
+  "CAPTURE": "2026-11-29-auth0-pricing",
+  "ATOMS_CREATED": [
+    "2026-11-29-auth0-adaptive-mfa.md",
+    "2026-11-29-auth0-add-ons.md",
+    "2026-11-29-auth0-ai-identity.md",
+    "2026-11-29-auth0-attack-protection.md",
+    "2026-11-29-auth0-deployment-models.md",
+    "2026-11-29-auth0-enterprise.md",
+    "2026-11-29-auth0-essentials.md",
+    "2026-11-29-auth0-extensibility.md",
+    "2026-11-29-auth0-fine-grained-auth.md",
+    "2026-11-29-auth0-free-plan.md",
+    "2026-11-29-auth0-highly-regulated.md",
+    "2026-11-29-auth0-m2m-tokens.md",
+    "2026-11-29-auth0-nonprofits.md",
+    "2026-11-29-auth0-private-cloud-basic.md",
+    "2026-11-29-auth0-private-cloud-performance.md",
+    "2026-11-29-auth0-private-cloud-performance-plus.md",
+    "2026-11-29-auth0-professional.md",
+    "2026-11-29-auth0-public-cloud.md",
+    "2026-11-29-auth0-startups.md"
+  ],
+  "ATOMS_EXTENDED": [],
+  "FRICTIONS_RAISED": [],
+  "ERRORS": []
+}

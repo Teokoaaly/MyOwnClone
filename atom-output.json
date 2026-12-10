@@ -1,0 +1,31 @@
+{
+  "atoms_created": {
+    "items": [
+      "2026-12-03-digitalocean-per-second-billing",
+      "2026-12-03-digitalocean-basic-droplets",
+      "2026-12-03-digitalocean-cpu-optimized-droplets",
+      "2026-12-03-digitalocean-general-purpose-droplets",
+      "2026-12-03-digitalocean-memory-optimized-droplets",
+      "2026-12-03-digitalocean-storage-optimized-droplets",
+      "2026-12-03-digitalocean-v5-droplets",
+      "2026-12-03-digitalocean-free-credit",
+      "2026-12-03-digitalocean-billing-alerts",
+      "2026-12-03-digitalocean-marketplace-apps",
+      "2026-12-03-digitalocean-refund-policy"
+    ]
+  },
+  "atoms_extended": {
+    "items": []
+  },
+  "capture_processed": true,
+  "frictions": [
+    "Per-second billing exposes true per-second costs while monthly bundled caps abstract granularity behind fixed limits, making direct cost comparison difficult for mixed workloads",
+    "Basic Droplets use older generation hardware with variable CPU, while CPU-Optimized Droplets guarantee dedicated 2.6GHz+ vCPUs and NVMe SSDs (Premium), creating a cost/performance trade-off for compute-bound workloads",
+    "Memory-Optimized Droplets (8 GiB RAM per vCPU) may provide too much memory for compute-light workloads or too little for genuinely memory-intensive workloads, creating risk of OOM errors or wasted resources",
+    "Storage-Optimized Droplets deliver NVMe parallelism at a premium price, while Memory-Optimized Droplets also use NVMe but tuned for database workloads; choosing between them depends on I/O intensity vs. memory intensity",
+    "v5 Droplets (5th Gen AMD EPYC) require newer hardware support; workloads needing AVX-512 or specific EPYC instructions may be constrained to v5 types, creating cost and compatibility friction with older generation types",
+    "$5 free credit consumption rates vary significantly by droplet type and usage pattern, from lasting full 90 days on small basic droplets to being exhausted in hours on high-end storage-optimized droplets",
+    "Per-second billing provides cost transparency but operates on a different granularity than monthly budgeting alerts, creating near-threshold notifications for many short-lived workloads and making correlation with actual usage difficult",
+    "No-refund policy combined with per-second billing's 60-second minimum charge creates tension: customers are discouraged from rapid experimentation despite per-second billing's intent to enable it, as even short experiments incur a baseline cost"
+  ]
+}

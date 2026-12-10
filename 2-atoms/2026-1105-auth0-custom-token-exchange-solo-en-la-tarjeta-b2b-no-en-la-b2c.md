@@ -1,0 +1,21 @@
+---
+id: 2026-1105-auth0-custom-token-exchange-solo-en-la-tarjeta-b2b-no-en-la-b2c
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-auth0-pricing.md]
+links: ["[[2026-1103-auth0-professional-4-features-de-seguridad-enterprise]]", "[[2026-1104-auth0-el-render-completo-confirma-que-35-y-240-son-b2c-y-150-800-son-b2b]]", "[[2026-1101-auth0-b2b-essentials-escala-por-mau]]"]
+---
+
+## Claim
+En la página de precios de Auth0, **"Custom Token Exchange" aparece únicamente en la tarjeta del plan Professional de la columna B2B** (sección "### B2B Pricing", bloque "**Professional — from $800/month**", línea 243). La tarjeta del plan Professional **B2C** (bloque "**Professional — from $240/month**", líneas 87-92) lista solo tres features: "Enhanced Attack Protection", "Use your existing User Database for Logins" y "Enterprise Multi-Factor Authentication", más "Add-ons: M2M Tokens" — **sin Custom Token Exchange**. Además, el feature matrix **no tiene ninguna fila "Custom Token Exchange"** en ninguna de las dos columnas (B2C ni B2B): la feature es invisible en la tabla de comparación.
+
+## Why It Matters
+Convierte una feature en **no cotizable**: no hay fila en la matriz que diga en qué plan está disponible, no hay columna que la niegue, y el único lugar donde aparece es una tarjeta de highlights de la columna B2B. Para un producto que intercambia tokens entre servicios ([[2026-1022-myclone-auth-jwt-account-type-creator]]), la lectura operativa es que **Custom Token Exchange es una capacidad de Professional B2B ($800/mes) y no está documentada en la comparación de features**, de modo que no se puede usarla para decidir el plan mínimo: solo se descubre leyendo la tarjeta B2B. Es un patrón que el vault ya vio en esta página con el add-on de M2M ([[2026-1104-auth0-m2m-addon-en-essentials-b2b-choca-con-el-feature-matrix]]): **la tarjeta de plan y la matriz de features no son el mismo documento**, y aquí la divergencia es total (la matriz no la menciona). Y conecta con la regla de lectura B2C/B2B que el vault fijó el 11-04 ([[2026-1104-auth0-el-render-completo-confirma-que-35-y-240-son-b2c-y-150-800-son-b2b]]): la prima de $800 sobre los $240 del Professional B2C no es solo "más límites", incluye features que no existen en el plan B2C equivalente.
+
+## [FRICTION]
+> [[2026-1103-auth0-professional-4-features-de-seguridad-enterprise]] (escrita el 2026-11-03) afirma, en su Claim, que "El plan **Professional de Auth0 ($240/mes en el escalón de 500 MAU)** añade sobre Essentials cuatro features: "**Use your existing User Database for Logins**", "**Enterprise Multi-Factor Authentication**", "**Custom Token Exchange**" y "**Enhanced Attack Protection**"".
+> Este átomo presiona esa creencia en un punto concreto: la lista de cuatro features **no corresponde a la tarjeta B2C de $240**, que no menciona Custom Token Exchange, sino a la tarjeta **B2B** de $800. La fuente de aquel átomo fue el render reducido del 11-03, en el que las tarjetas se imprimieron bajo el encabezado "B2B BILLING" junto a precios de $35/$240 — es decir, un render en modo B2B con el precio pegado del modo B2C, el mismo artefacto que ya se había diagnosticado en [[2026-1103-auth0-precios-35-y-240-bajo-el-encabezado-b2b-billing]].
+> Ambas no pueden ser completamente correctas: o el plan Professional B2C incluye Custom Token Exchange y su tarjeta la omite, o la feature pertenece solo a la tarjeta B2B y el átomo viejo le atribuyó un precio y una columna equivocados. El material del 11-05 no permite cerrar la ambigüedad — porque el feature matrix **no tiene fila para esta feature** — pero sí descarta que la lista de cuatro features sea la del plan de $240 tal como el texto del 11-03 lo imprimía. Marcado para juicio humano, no auto-resuelto: el átomo viejo conserva su `Claim` sin reescribir, y su parte correcta (que Professional es donde Auth0 pasa de autenticación a control de acceso) sigue en pie.
+
+## Nota de verificación
+"Custom Token Exchange" aparece **una sola vez** en `sources/2026-11-05-auth0-pricing.md` (línea 243, tarjeta B2B Professional); la búsqueda en `sources/` no lo encuentra en ninguna fila de matriz de 11-01, 11-02, 11-04 ni 11-05. La tarjeta B2C Professional (líneas 87-92) y la B2B Professional (líneas 238-246) se leen literalmente de la misma fuente.

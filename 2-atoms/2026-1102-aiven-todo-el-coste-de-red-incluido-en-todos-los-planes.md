@@ -17,3 +17,6 @@ La fila **"All networking cost included"** sigue marcada en los seis planes en l
 
 ## Actualización 2026-11-04
 Fuente: `sources/2026-11-04-aiven-pricing.md` (quinta captura, render completo). La fila **"All networking cost included"** sigue marcada en los seis planes y la FAQ de hyperscalers **vuelve a renderizarse con la lista desglosada** de partidas que el 11-03 había eliminado: "Cloud providers charge separately for: High availability and multi-AZ replication; Automated backups and storage retention; Data transfer and egress between services or regions; Monitoring and alerting tools; The engineering time to configure, maintain, and upgrade everything". La inclusividad de red queda confirmada por quinta captura; en esta versión el contraste con los hyperscalers es explícito y enumerado, no genérico.
+
+## 2026-11-06 — re-verificación
+La captura del 2026-11-06 mantiene la fila **"All networking cost included"** marcada en los seis planes (Free a Premium), sin variación frente a la captura anterior. La inclusividad de red se mantiene confirmada por sexta captura consecutiva. El word_count de la fuente es 2577.

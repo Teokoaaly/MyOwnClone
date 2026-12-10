@@ -1,0 +1,18 @@
+---
+id: 2026-1105-brightdata-los-nombres-de-archivo-de-los-testimonios-no-coinciden-con-la-marca-publicada
+type: atom
+certainty: solid
+sources: [sources/2026-11-05-brightdata-pricing.md]
+links: ["[[2026-1102-brightdata-siete-testimonios-con-video-repetidos-tres-veces]]", "[[2026-1102-brightdata-doce-logos-de-clientes-enterprise-tras-los-50000]]", "[[2026-1105-brightdata-el-render-alterna-y-el-estado-degradado-ya-no-es-el-mayoritario]]"]
+---
+
+## Claim
+La captura del **2026-11-05** expone los **nombres de archivo de los 42 assets de la sección de testimonios** (`media.brightdata.com/2026/07/`), y **no coinciden con la marca que el texto publica**: `foundable.svg` es el logo de **Fundable**, `parallex.svg` el de **Parallax Vision**, `retriver_ai.svg` el de **RTRVR**, `vibelist.svg` el de **Vibeslist**, `scalestack_logo.svg` el de **ScaleStack** y `Senso.svg` el de **Senso**. Los siete retratos son `.jpg` con el nombre de la persona salvo uno: **`Bevani.jpg` es la fotografía de Bhavani Kalisetty**, cuya captura del 11-04 solo conservaba el `viewBox='0 0 769 433'` sin ningún nombre. Los activos de cliente viven en un directorio distinto y más antiguo: los **13 logos de `media.brightdata.com/2025/07/`** (`logo_cdnlogo.svg` —el propio de Bright Data— más `logo_club_med.svg`, `logo_deloitte.svg`, `logo_etoro.svg`, `logo_mcdonalds.svg`, `logo_moodys.svg`, `logo_nbc_universal.svg`, `logo_nokia.svg`, `logo_oxford.svg`, `logo_pfizer.svg`, `logo_shopee.svg`, `logo_taboola.svg`, `logo_united_nations.svg`).
+
+## Why It Matters
+Con esta captura el vault puede **auditar la escala de clientes de Bright Data por segunda vez y con una fuente independiente de la del 11-02**: los nombres de archivo de los logos son verificables, y la comprobación cierra —las doce marcas nombradas son las mismas doce, ni una más ni una menos, en las dos capturas donde el render las resolvió.
+Pero el dato útil es otro, y es de método: **el nombre de archivo de un logo de cliente no es su nombre de marca**. `foundable.svg` no es "Foundable", `parallex.svg` no es "Parallex", `retriver_ai.svg` no es "Retriver AI", y `Bevani.jpg` no es "Bevani". Cualquier pipeline que deduplique la lista de clientes por nombre de archivo —o que la use como clave— **producirá una lista de marcas equivocada** o, peor, nombres que nunca se resolverán a una marca real. El nombre de archivo solo vale como **identificador técnico estable**, no como etiqueta.
+Y hay una consecuencia de freshness que el corpus no había aislado: los activos no son todos del mismo lote. Los logos de cliente están en `2025/07/` (lote antiguo, coherente con un bloque de logotipos que no se rehace) y los de testimonio en `2026/07/` (lote reciente, coherente con el texto de testimonios). Es decir, **la página mezcla dos capas de marca de edades distintas**, y el rótulo "Trusted by 50,000+ customers worldwide" es de una capa y las fotos de testimonio son de otra.
+
+## Nota de verificación
+Recuentos verificados sobre `sources/2026-11-05-brightdata-pricing.md`: 55 referencias a `media.brightdata.com` = **13** en `2025/07/` (todas `.svg`) + **42** en `2026/07/` (**21 `.jpg`** + **21 `.svg`**); 21 `.jpg` = 7 archivos únicos × 3 repeticiones; 21 `.svg` de 2026 = 6 archivos únicos × 3 repeticiones (`retriver_ai.svg` aparece 6 veces porque lo comparten los dos testimonios de RTRVR). La correspondencia marca↔archivo se establece por la posición del bloque de testimonio en la captura (nombre y cargo inmediatamente junto a su logo), no por el nombre de archivo. La captura **no** publica: qué producto consume cada cliente, su volumen, su condición de cliente de pago, ni la fecha de los lotes de activos.

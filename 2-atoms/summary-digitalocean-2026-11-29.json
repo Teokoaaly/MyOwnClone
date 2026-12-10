@@ -1,0 +1,25 @@
+{
+  "ATOMS_CREATED": [
+    "2026-11-29-digitalocean-per-second-billing",
+    "2026-11-29-digitalocean-bundled-plans",
+    "2026-11-29-digitalocean-v5-droplets",
+    "2026-11-29-digitalocean-basic-droplets",
+    "2026-11-29-digitalocean-cpu-optimized-droplets",
+    "2026-11-29-digitalocean-general-purpose-droplets",
+    "2026-11-29-digitalocean-memory-optimized-droplets",
+    "2026-11-29-digitalocean-storage-optimized-droplets"
+  ],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "/home/haxth3/wiki/0-raw/2026-11-29-digitalocean-droplets-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": [
+    "Per-second billing exposes true usage-based costs while bundled plans abstract granularity behind fixed monthly caps, making direct cost comparison difficult for mixed workloads",
+    "Bundled cap may feel restrictive or overly generous depending on actual consumption patterns, making choice between billing models difficult without usage projections",
+    "Per-second billing (60s minimum) vs v5 actual-hours billing: different models for different use cases without unified pricing framework across droplet generations",
+    "v5 introduces 5th Gen AMD EPYC with different pricing; Basic Droplets use older hardware with monthly caps, forcing trade-off between cost and hardware capability",
+    "CPU-Optimized Droplets command ~10x hourly rate of Basic Droplets; moderately CPU-bound workloads may find performance-per-dollar unfavorable vs Basic but cannot justify cost if not needing dedicated CPU",
+    "General Purpose Droplets use modest CPU frequencies and SSD storage vs CPU-Optimized's high-GHz vCPUs and NVMe; single-thread demanding workloads may be slower on General Purpose but pay significantly less",
+    "Memory-Optimized Droplets double the RAM-to-CPU ratio at higher hourly rates; workloads with moderate memory needs may find premium pricing unjustified vs General Purpose, but apps needing large address spaces will degrade on General Purpose due to swapping/OOM",
+    "Storage-Optimized Droplets sacrifice memory density for I/O throughput; workloads needing both high memory and high I/O must choose specialized types or pay premium for General Purpose with SSD, which neither maximizes memory nor I/O like the specialized options"
+  ]
+}

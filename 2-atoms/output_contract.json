@@ -1,0 +1,7 @@
+{
+  "ATOMS_CREATED": ["2026-1208-tailscale-kb-zero-trust-identity"],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-08-tailscale-docs.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": ["2026-1208-tailscale-kb-zero-trust-identity: Intermittent appearance of \"Ask AI\" in Tailscale KB captures creates friction for vault retrieval systems. The feature appears in some captures (12-07, 12-03) but not others (12-05), making it unreliable as a stable characteristic of the KB. This capture (12-08) contains \"Ask AI\" at the footer, continuing the pattern of reappearance after temporary absence. The vault cannot depend on consistent availability when generating user-facing guidance about Tailscale's documentation surface."]
+}

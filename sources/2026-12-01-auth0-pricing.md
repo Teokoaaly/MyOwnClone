@@ -1,0 +1,265 @@
+---
+url: https://auth0.com/pricing
+captured: 2026-12-01
+word_count: 2526
+status: raw
+---
+
+# The first and last auth platform you'll ever need
+
+Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+.
+
+Start building for free
+
+Talk to our Sales team
+
+WHAT IS YOUR USE CASE?
+
+B2C Billing
+
+Monthly Yearly
+
+How many monthly active users?
+
+500 1,000 2,500 5,000 7,500 10,000 20,000 30,000+
+
+Free
+
+$0/ month
+
+No credit card needed to sign up.
+
+Start building for free
+
+Up to 25,000 monthly active users
+
+Includes
+
+- 1 Custom Domain* Secure Agentic AI workflows
+- Passwordless Authentication Unlimited Social Connections**
+- 5 Organizations Brand Customization
+- Basic Attack Protection Community Support
+- 1 Enterprise Connection New
+- Self-Service SSO New
+- SCIM New
+
+* credit card verification required for custom domains.
+
+** subject to system limitations.
+
+Essentials
+
+$35/ month
+
+For projects with higher production demands.
+
+Sign up
+
+Up to 500 monthly active users
+
+Includes
+
+- Everything in Free, plus¹
+- Higher Auth, API limits, and Feature limits
+- Pro Multi-Factor Authentication
+- Role-based Access Control Per Organization
+- 10 Organizations (How we model your customers)
+- Stream Auth0 Audit Logs to Datadog, Splunk, AWS, Azure, etc.
+- Separate Production & Development Environments
+- Standard Support
+
+¹ Upgrade to B2B to continue using EC, Self-Service SSO, and SCIM.
+
+Professional
+
+$240/ month
+
+Best for teams and projects that need added security.
+
+Sign up
+
+Up to 500 monthly active users
+
+Includes
+
+- Everything in Essentials, plus¹
+- Use your existing User Database for Logins
+- Enterprise Multi-Factor Authentication
+- Custom Token Exchange
+- Enhanced Attack Protection
+- ****
+
+- M2M Tokens Add-on
+
+¹ Upgrade to B2B to continue using EC, Self-Service SSO, and SCIM.
+
+Enterprise
+
+For enterprises that need to scale. Top-tier SLAs, advanced security, white-glove support and more.
+
+Contact us
+
+Includes
+
+- Everything in Professional plus...
+- Custom User & SSO Tiers
+- 99.99% SLA
+- Enterprise Rate Limits
+- Enterprise Administration & Support
+- ****
+
+- Advanced Security Features Add-on
+- Private Deployment Add-on
+
+Compare plans
+
+Explore special pricing for startups and nonprofits
+
+Zinnia
+
+Siemens
+
+Signify
+
+Jamf
+
+City of LA
+
+McLaren
+
+PGA of America
+
+Zapier
+
+Cribl
+
+Claas
+
+Vialto Partners
+
+Jersey Mike's Subs
+
+Arduino
+
+Wyndham Hotels & Resorts
+
+Bluetooth
+
+Maven AGI
+
+## Enterprise add-ons to fit your needs
+
+### AI Identity for B2B & AI Identity for Commerce
+
+Connect your AI agents to apps, APIs, and MCP servers in a more secure manner. Give users control over the actions AI agents can perform and the data they can access. Enable human confirmation for critical agent actions. All with just a few lines of code.
+
+Read the docs→
+
+### Fine-Grained Authorization
+
+A highly scalable authorization service for developers that helps them implement authorization for any kind of application, and enable user collaboration and granular access control using easy-to-use APIs. Available in Public Cloud and Private Cloud AWS.
+
+Read the docs
+
+### Attack Protection
+
+Keep your users and services safe from password leaks, intruders, and scripted attacks from bots. Protect and notify your users when credentials are leaked or during an attempted account takeover. Use risk intelligence enhanced with third-party supplemental signals to detect threats and inform access decisions. With Tenant ACL, use out-of-the-box blocklists of known malicious networks & anonymizers.
+
+Read the docs
+
+### Private Cloud
+
+A low-friction, dedicated Auth0 deployment model for enhanced performance, security, and compliance over our standard public cloud offering.
+
+Read the docs
+
+### Adaptive MFA
+
+Protect against malicious attacks with minimal impact to your users. Adaptive MFA is designed to only be triggered when a login is suspected to be risky via different risk profiles.
+
+Read the docs
+
+### Machine-to-Machine Tokens
+
+Easily facilitate secure communication between your API and both non interactive external clients as well as internal APIs with the flip of a switch and standard based protocols. M2M add-ons are also available on Professional self-service plans.
+
+Read the docs
+
+### Highly Regulated Identity
+
+Secure sensitive customer operations beyond login with Financial Grade IdentityTM controls (Strong Customer Authentication, FAPI protocols) and Customer Managed Keys.
+
+Read the docs
+
+### Advanced Extensibility
+
+Unlock deep customization to meet your unique needs for Customer Identity. With Actions, Forms, and Auth0 Marketplace, leverage the maximum number of Actions and Forms (within platform performance limits) to customize and extend Identity with both pro- and no-code solutions.
+
+Read the docs
+
+### HIPAA BAA & PCI
+
+Auth0 can provide compliance for several standards including HIPAA via a Business Associate Agreement and PCI compliant environments.
+
+Read the docs
+
+## Special plans for special organizations
+
+### Startups
+
+Congrats on building something extraordinary. Let us make your customer login experience awesome so you can focus on everything else. Did we mention our startup program is free for a year?
+
+Auth0 for Startups
+
+### Nonprofits
+
+Our mission is to support your mission. Reduce security and compliance risks, improve your donor and volunteer experience, and enhance your technology investments - all with a simple login box.
+
+Auth0 for Nonprofits
+
+## Compare Plans
+
+[... middle omitted — see footer ...]
+
+You can learn more about security at Auth0 at our security page.
+
+What happens if I stop using Auth0? How do I know my user's data is safe?
+
+Your data is safe as long as it's stored in our servers. If you choose to stop using Auth0, exporting your data is a simple matter. Head over to the Auth0 Dashboard and go to the extensions page. Select "User Import/Export" and proceed to enable the extension. If you need help using the extension, check our docs.
+
+If you feel the export extension does not fill your needs, the Auth0 management API lets you fully inspect all the data from your account. With it, you can export all data to any format.
+
+If I surpass the 25,000 users Free Plan do I need to select a Paid Plan with a higher MAU Quota?
+
+Yes, if you pass the 25,000 users mark, you need to select an applicable paid Plan and select the right amount of users for your use case. Paid plans let you pick a custom number of users, from 1,000 up to 100,000 or more. Several plans are available to best suit the needs of different use cases in addition to providing access to a greater amount of features that increases what you can do with Auth0.
+
+What are the different deployment models?
+
+Auth0 can run as a third-party service on the Auth0 public cloud or in an isolated private deployment. In particular, Auth0 supports four different types of deployments:
+
+- Public Cloud: multi-tenant (shared-instance)
+- Private Cloud Basic: Dedicated option that builds on Public Cloud performance and management that addresses specific data residency needs
+- Private Cloud Performance: Includes all Private Cloud Basic capabilities and increases requests per second (RPS) to 500, and includes options for upgrade control, load testing, and a GEO-HA add-on.
+- Private Cloud Performance Plus: Includes all Private Cloud Performance capabilities and increases RPS to 1,500
+
+What's Auth0's uptime and status?
+
+Auth0 systems have over 99.99% monthly uptime figures for most regions. You can check the current and past status and uptime figures at the status and uptime pages.
+
+How long does my trial last?
+
+The trial period lasts 22 days. After that, the Free Plan gets activated automatically. If you wish to continue using some of the features from our paid plans, please choose one from above.
+
+Do you have any special offers for Startups?
+
+Yes, Auth0 and our network of partners want to see you succeed! We provide a special plan for Startups that includes 100K monthly external active users, Enterprise Identity Providers, Pro MFA & Password Protection and SSO for Auth0 Dashboard free for a whole year. You can also apply for $5,000 in AWS credits. Check the requirements and apply here!
+
+How do I get Special Pricing and Services for Nonprofits and Charitable Organizations?
+
+We are committed to Secure Access For Everyone and making the world a SAFEr place. With our Social Impact Program, we want to make sure your technology is running alongside your ambitions from day one. All paid plans are eligible for a Social Impact discount.
+
+Request the Nonprofit and Social Good Benefits and Pricing Sheet here which includes the Criteria and Validation Steps.
+
+Not sure which plan is right for you?
+
+Talk to an expert
