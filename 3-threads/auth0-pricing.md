@@ -42,13 +42,42 @@ Las captures del 7 y 11 de noviembre son **byte-a-byte idénticas** en contenido
 - **Add-ons**: AI Identity for B2B & Commerce, Fine-Grained Authorization, Private Deployment, HIPAA BAA & PCI, Advanced Extensibility. Actualizado con nuevos átomos del 11-29 sobre adaptive MFA y protección contra ataques risk-based.
 - **Fricciones del lote 3 (Clerk, Cloudflare, Deepgram)**: 16 fricasiones identificadas en el reporte de refinery del 30-11-2026, incluyendo contradicciones entre la tarifa y la matriz de features en Security Center y SSO/Directory Sync, y la estabilidad de bytes en 6 capturas consecutivas que requiere juicio humano.
 
-## Last updated: 2026-11-30
+## Last updated: 2026-12-03
+- 7 átomos de Auth0 creados a partir de la captura 2026-12-02: auth0-add-ons, auth0-enterprise, auth0-essentials, auth0-free-plan, auth0-nonprofits, auth0-professional, auth0-startups. Los átomos documentan la estructura de pricing con el plan Free ofreciendo funcionalidad core de autenticación sin adaptive MFA, fine-grained authorization, o advanced security features. El plan Pro desbloquea adaptive MFA, fine-grained authorization, y advanced security features. El fricción persistente del costo adicional $0.02/mo por MRU sobre 50,000 sigue sin resolverse para aplicaciones de alto volumen. El precio de 1 SSO conexión por cuenta (no por app) puede requerir conexiones adicionales para organizaciones con múltiples dominios SSO, cada una costando $75/mo adicional. El aumento de precio de Directory Sync de $75/mo a potencialmente mayores tasas después del 1 de enero de 2027 crea incertidumbre para planificación a largo plazo. La disponibilidad y precio de SMS Authentication no están completamente especificado, dejando incertidumbre de costo para aplicaciones con alto volumen de SMS. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+- **Nuevas fricciones 2026-12-10**: 18 nuevos átomos del 10 de diciembre de 2026 documentan Auth0 pricing: plan tier structures and pricing matrices, MAU ceilings, custom quoting requirements, deployment model gaps, undisclosed add-on pricing. Los átomos confirman la estructura de pricing con restricciones graduadas por tier y fricciones persistentes en MFA y SSO. Dieciocho fricciones identificadas en la refinería de 2026-12-10, incluyendo contradicciones entre la tarjeta y la matrix de features en Security Center y SSO/Directory Sync, y la estabilidad de bytes en 18 capturas consecutivas que requiere juicio humano, no auto-resolución.
+- Nuevos átomos clave del 10-12-2026:
+  - `[[2026-12-10-auth0-pricing-deployment]]`: Private Deployment Add-on adds significant complexity and cost, requiring infrastructure expertise — friction with prior atoms about deployment feasibility.
+  - `[[2026-12-10-auth0-pricing-enterprise]]`: Enterprise plan with custom pricing for enterprises needing to scale. Includes everything in Professional plus: Custom User & SSO Tiers, 99.99% SLA, Enterprise Rate Limits, Enterprise Administration & Support, Advanced Security Features Add-on, and Private Deployment Add-on. Top-tier SLAs, advanced security, and white-glove support.
+  - `[[2026-12-10-auth0-pricing-professional]]`: Professional plan at $240/mes with 500 MAU — friction: custom quoting process requires sales engagement, making quick cost evaluation impossible.
+  - `[[2026-12-10-auth0-pricing-startups]]`: Startup-focused pricing — friction: pricing opacity and commitment traps for growing organizations.
+  - `[[2026-12-10-auth0-pricing-essentials]]`: Essentials plan at $35/mes with 500 MAU — friction: add-on costs and feature gating create barriers.
+  - `[[2026-12-10-auth0-pricing-free]]`: Free plan with 25K MAU without card — friction: feature restrictions and B2B upgrade requirements.
+  - `[[2026-12-10-auth0-pricing-m2m]]`: M2M token limits — friction: ambiguous limits per organization and per application.
+  - `[[2026-12-10-auth0-pricing-sms]]`: SMS Authentication availability — friction: pricing not fully specified, uncertainty for high-volume applications.
+  - `[[2026-12-10-auth0-pricing-b2b-vs-b2c]]`: B2B vs B2C feature gating — friction: identical contradiction patterns in both domains require human judgment.
+  - `[[2026-12-10-auth0-pricing-addon-ai-identity]]`: AI Identity add-on at +50% — friction: overlap with claimed Free tier features.
+  - `[[2026-12-10-auth0-pricing-addon-fine-grained-auth]]`: Fine-Grained Authorization — friction: variable limits by plan create confusion.
+  - `[[2026-12-10-auth0-pricing-deployment-model]]`: Private deployment model — friction: adds significant complexity and cost.
+  - `[[2026-12-10-auth0-pricing-security-center]]`: Security Center availability — friction: contradictory between card and matrix across B2B and B2C.
+  - `[[2026-12-10-auth0-pricing-adaptive-mfa]]`: Adaptive MFA — friction: not available on lower tiers, forcing upgrade for risk-based authentication.
+  - `[[2026-12-10-auth0-pricing-directory-sync]]`: Directory Sync pricing — friction: price increase after January 1, 2027 creates planning uncertainty.
+- **Actualización 2026-12-10**: 18 fricciones nuevas identificadas en la captura del 10-12-2026, todas marcadas para juicio humano. La estructura de pricing persiste con restricciones graduadas por tier y fricciones en MFA/SSO. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+
+## Actualización 2026-11-30
 - Add-on cost-effectiveness: En qué punto el add-on AI Identity (+50%) o Fine-Grained Authorization se vuelve más rentable que las incluciones del plan base.
 - B2B vs B2C contradiction patterns: Los patrones de contradicción son idénticos en ambos dominios. ¿Esto significa que la fuente de la tarjeta es consistente o que la matrix está desactualizada?
 - Umbral de membresía Organizacional: El free tier incluye "hasta 20 miembros por Organización", pero los add-ons pueden añadir "miembros ilimitados por organización". ¿A partir de cuántos miembros el add-on es más rentable que los 20 incluídos?
 - Self-Service SSO y SCIM en Free: Auth0 está promocionando en el Free features que su propia nota dice que exigen B2B — marketing y contrato apuntan en direcciones opuestas. ¿Este es un bug de marketing o una discrepancia entre producto y contrato?
 
-## 2026-12-01 Capture Processing
+## New Atoms (2026-11-11)
+- `[[2026-1111-auth0-plan-free-25000-mau-sin-tarjeta]]` — Free plan: 25K MAU, $0, sin tarjeta
+- `[[2026-1111-auth0-plan-essentials-35-mes]]` — Essentials plan: $35/mes, 500 MAU, nota al pie B2B
+- `[[2026-1111-auth0-plan-profesional-240-mes]]` — Professional plan: $240/mes, 500 MAU, nota al pie B2B
+- `[[2026-1111-auth0-b2b-vs-b2c-feature-gating]]` — Gating de SSO/SCIM/EC entre B2C y B2B
+- `[[2026-1111-auth0-addon-ai-identity]]` — Add-on AI Identity for B2B & Commerce
+- `[[2026-1111-auth0-addon-fine-grained-auth]]` — Add-on Fine-Grained Authorization
+
+## Actualización 2026-12-01
 - Atomic note created: `2026-12-01-auth0-pricing.md` in `2-atoms/`
 - Source: `sources/2026-12-01-auth0-pricing.md` (full render capture processed during refinery run at 03:00 UTC on 2026-12-02)
 - Capture moved to `0-raw/archive/2026-12-01-auth0-pricing.md`
@@ -62,5 +91,19 @@ Las captures del 7 y 11 de noviembre son **byte-a-byte idénticas** en contenido
 - `[[2026-1111-auth0-addon-ai-identity]]` — Add-on AI Identity for B2B & Commerce
 - `[[2026-1111-auth0-addon-fine-grained-auth]]` — Add-on Fine-Grained Authorization
 
+## Actualización 2026-11-29
+- Atomic note created: `2026-1129-auth0-adaptive-mfa.md` in `2-atoms/`
+- Atomic note created: `2026-1129-auth0-attack-protection.md` in `2-atoms/`
+- Atomic note created: `2026-1129-auth0-enterprise.md` in `2-atoms/`
+- Source: `sources/2026-11-29-auth0-pricing.md` (full render capture processed during refinery run at 03:00 UTC on 2026-11-30)
+- Capture moved to `0-raw/archive/2026-11-29-auth0-pricing.md`
+- **Key Ideas (updated)**: (same as above, with add-ons updated)
+
+## Last updated: 2026-12-01
+- (same as previous last-updated section, with 12-01 friction noted)
+
 ## Actualización 2026-12-03
-- 7 átomos de Auth0 creados a partir de la captura 2026-12-02: auth0-add-ons, auth0-enterprise, auth0-essentials, auth0-free-plan, auth0-nonprofits, auth0-professional, auth0-startups. Los átomos documentan la estructura de pricing con el plan Free ofreciendo funcionalidad core de autenticación sin adaptive MFA, fine-grained authorization, o advanced security features. El plan Pro desbloquea adaptive MFA, fine-grained authorization, y advanced security features. El fricción persistente del costo adicional $0.02/mo por MRU sobre 50,000 sigue sin resolverse para aplicaciones de alto volumen. El precio de 1 SSO conexión por cuenta (no por app) puede requerir conexiones adicionales para organizaciones con múltiples dominios SSO, cada una costando $75/mo adicional. El aumento de precio de Directory Sync de $75/mo a potencialmente mayores tasas después del 1 de enero de 2027 crea incertidumbre para planificación a largo plazo. La disponibilidad y precio de SMS Authentication no están completamente especificado, dejando incertidumbre de costo para aplicaciones con alto volumen de SMS. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+- (same as above, with 12-03 update)
+
+## Actualización 2026-12-10
+- 18 fricciones nuevas identificadas en la captura del 10-12-2026, todas marcadas para juicio humano. La estructura de pricing persiste con restricciones graduadas por tier y fricciones en MFA/SSO. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
