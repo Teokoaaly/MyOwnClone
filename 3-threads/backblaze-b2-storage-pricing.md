@@ -45,7 +45,10 @@ Backblaze B2 Cloud Storage offers simple, cost-effective object storage with pay
   - 2026-12-08-backblaze-b2-rendimiento: tres principios (focus, innovative design, scaled infrastructure)
   - 2026-12-08-backblaze-b2-overdrive: ya existía el átomo premium a $15/TB/mo con compromiso multipetabyte
 - Se movió la captura a 0-raw/archive/ por procesamiento completado
-- Los átomos cumplen regla mínima de 2 enlaces wikilink cada uno y referencian fuentes en sources/
+- Los átomos cumplen regla mínima de 2 enlaces wikilink cada uno y referencian fuentes en sources/.
+
+## Actualización 2026-12-21
+44 nuevos átomos del 20 de diciembre de 2026 (procesados en la refinery run de 2026-12-21) documentan Backblaze B2 Cloud Storage pricing y features. Los átomos confirman el modelo pay-as-you-go sin compromiso mínimo: costo basado en almacenamiento y egress consumidos. Estructura de pricing: **Storage**: $6.95/TB/mes (basado en rates byte-hour), con descuentos por volumen para almacenamiento mayor a 20TB/mes. **Egress/download**: $0.01/GB para los primeros 10TB/mes, rates reducidas en volúmenes mayores. **First 10GB free** sin condiciones ni límites de tiempo. **Class A/B/C API calls gratuitas**, Class D a $0.004 por 10,000 llamadas (primeras 2,500 llamadas por día free). **3x free egress threshold**: calculated over byte-hours over billing cycle, creating un umbral móvil — cargas de trabajo con crecimiento estacional pueden exceder el threshold inesperadamente y incurrir en overage de $0.01/GB. **B2 Overdrive**: $15/TB/mo con egress ilimitado free, differential de costos sustancial vs tier base, requiere trade-offs intencionales entre necesidades de throughput y predictibilidad presupuestaria. Se identifican fricciones principales sobre el umbral móvil de 3x y la decisión Overdrive vs base tier. Todos los átomos cumplen la regla mínima de 2 enlaces wikilink por átomo y referencian fuentes en sources/.
 
 ## Open Questions
 - Verify whether the $5.75/TB/month base rate holds across all regions or if regional variations exist
