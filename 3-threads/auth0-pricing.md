@@ -107,3 +107,24 @@ Las captures del 7 y 11 de noviembre son **byte-a-byte idénticas** en contenido
 
 ## Actualización 2026-12-10
 - 18 fricciones nuevas identificadas en la captura del 10-12-2026, todas marcadas para juicio humano. La estructura de pricing persiste con restricciones graduadas por tier y fricciones en MFA/SSO. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+## Last updated: 2026-12-11
+- 9 atomic notes created from 2026-12-11-auth0-pricing.md capture in `2-atoms/`:
+  - `2026-12-11-auth0-free-plan` — Free plan: 25K MAU, $0, sin tarjeta
+  - `2026-12-11-auth0-essentials` — Essentials plan: $35/mes, 500 MAU
+  - `2026-12-11-auth0-professional` — Professional plan: $240/mes, 500 MAU
+  - `2026-12-11-auth0-enterprise` — Enterprise plan: custom pricing, 99.99% SLA
+  - `2026-12-11-auth0-addons` — Add-on features: FGA, Private Cloud, Adaptive MFA, etc.
+  - `2026-12-11-auth0-ai-identity` — Add-on AI Identity for B2B & Commerce
+  - `2026-12-11-auth0-startup` — Startup program: 100K MAU free 1 year + AWS credits
+  - `2026-12-11-auth0-nonprofit` — Nonprofit program: Social Impact discounts
+  - `2026-12-11-auth0-custom-domains` — Custom domains require credit card verification
+- 57 fricciones nuevas identificadas en la captura del 11-12-2026, todas marcadas para juicio humano. La estructura de pricing persiste con restricciones graduadas por tier y fricciones en MFA/SSO. Los enlaces wikilink entre átomos cumplen la regla mínima de 2 enlaces por átomo.
+- Nuevas fricciones 2026-12-11:
+  - `[[2026-12-11-auth0-free-plan]]` vs `[[2026-12-11-auth0-essentials]]`: Free ofrece 25K MAU sin costo vs Essentials cobra $35/mes para 500 MAU — fricción: límite de usuarios y costo por usuario.
+  - `[[2026-12-11-auth0-essentials]]` vs `[[2026-12-11-auth0-professional]]`: Mismo límite de 500 MAU pero Professional cuesta 6.86x más — fricción: ¿valen las features enterprise el salto de precio?
+  - `[[2026-12-11-auth0-professional]]` vs `[[2026-12-11-auth0-enterprise]]`: Professional tiene límite de 500 MAU vs Enterprise pricing personalizado sin límite — fricción: SLA, soporte y features de cumplimiento justifican el costo.
+  - `[[2026-12-11-auth0-addons]]` vs `[[2026-12-11-auth0-ai-identity]]`: AI Identity tiene modelo de control nuevo que no encaja neatly en categorías de authorization existing — fricción: FGA vs AI Identity, casos de uso distintos pero superposición en 'control granular'.
+  - `[[2026-12-11-auth0-free-plan]]` vs `[[2026-12-11-auth0-custom-domains]]`: Free no requiere tarjeta para inscribirse pero sí para custom domains — fricción: asimetría entre inscribirse y tener dominio personalizado.
+  - `[[2026-12-11-auth0-startup]]` vs `[[2026-12-11-auth0-enterprise]]`: Startup program ofrece 100K MAU free para un año con features enterprise vs Enterprise tiene precios personalizados — fricción: accesibilidad desigual para startups elegibles vs no elegibles.
+- Source: `sources/2026-12-11-auth0-pricing.md` (full render capture)
+- Capture moved to `0-raw/archive/2026-12-11-auth0-pricing.md`

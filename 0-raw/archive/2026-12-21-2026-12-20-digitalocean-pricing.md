@@ -1,0 +1,6 @@
+# DigitalOcean Droplet Pricing
+
+Source: sources/2026-12-20-digitalocean-pricing.md
+URL: https://www.digitalocean.com/pricing/droplets
+Captured: 2026-12-20
+Status: ready

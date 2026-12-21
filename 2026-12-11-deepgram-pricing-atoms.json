@@ -1,0 +1,7 @@
+{
+  "ATOMS_CREATED": ["2026-12-11-deepgram-stt-rates", "2026-12-11-deepgram-stt-addons", "2026-12-11-deepgram-tts", "2026-12-11-deepgram-voice-agent", "2026-12-11-deepgram-audio-intelligence", "2026-12-11-deepgram-plans", "2026-12-11-deepgram-free-credit", "2026-12-11-deepgram-multichannel", "2026-12-11-deepgram-compliance"],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "/home/haxth3/wiki/0-raw/2026-12-11-deepgram-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": ["STT rate discrepancy between 2026-12-10 and 2026-12-11 captures", "Smart Formatting availability discrepancy by plan", "Aura-2 TTS rate discrepancy", "Voice Agent rate structure discrepancy", "Audio Intelligence per-token rates discrepancy", "Plans card-on-file requirement discrepancy", "Free credit minute allocation discrepancy", "Multichannel audio billing rate discrepancy", "Compliance standards scope varying by plan tier"]
+}

@@ -1,0 +1,30 @@
+{
+  "ATOMS_CREATED": [
+    "azure:design:cloud:architecture_styles",
+    "azure:design:cloud:design_patterns",
+    "azure:design:cloud:styles",
+    "azure:ai:baseline:architecture",
+    "azure:ai:foundry:chat",
+    "azure:compute:services",
+    "azure:compute:vm:baseline",
+    "azure:data:fabric:lakehouse",
+    "azure:data:services",
+    "azure:ops:mlops:maturity",
+    "azure:ops:genaiops:extension",
+    "azure:network:hub-spoke",
+    "azure:network:hybrid"
+  ],
+  "ATOMS_EXTENDED": [
+    "azure:design:cloud:complete",
+    "azure:ai:complete",
+    "azure:compute:complete",
+    "azure:data:complete",
+    "azure:ops:complete",
+    "azure:network:complete",
+    "azure:frameworks:complete"
+  ],
+  "CAPTURE": "2026-12-10-microsoft-azure-architecture",
+  "CAPTURE_ATOM": "azure:architecture:center: 2026-12-10",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": []
+}

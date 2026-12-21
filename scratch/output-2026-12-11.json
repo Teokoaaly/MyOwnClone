@@ -1,0 +1,15 @@
+{
+  "ATOMS_CREATED": [
+    "2026-12-11-cloudflare-r2-escalada-infinita",
+    "2026-12-11-cloudflare-r2-sin-egress",
+    "2026-12-11-cloudflare-r2-api-s3",
+    "2026-12-11-cloudflare-r2-migracion-progresiva",
+    "2026-12-11-cloudflare-r2-data-catalog",
+    "2026-12-11-cloudflare-r2-api-workers",
+    "2026-12-11-cloudflare-r2-block-vendedor"
+  ],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-11-cloudflare-products-r2.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": []
+}

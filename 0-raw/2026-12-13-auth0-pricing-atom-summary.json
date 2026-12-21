@@ -1,0 +1,30 @@
+{
+  "CAPTURE": "/home/haxth3/wiki/0-raw/2026-12-13-auth0-pricing.md",
+  "ATOMS_CREATED": [
+    "2026-12-13-auth0-pricing-free",
+    "2026-12-13-auth0-pricing-essentials",
+    "2026-12-13-auth0-pricing-professional",
+    "2026-12-13-auth0-pricing-enterprise",
+    "2026-12-13-auth0-pricing-m2m",
+    "2026-12-13-auth0-pricing-ai-identity",
+    "2026-12-13-auth0-pricing-startups",
+    "2026-12-13-auth0-pricing-nonprofits",
+    "2026-12-13-auth0-pricing-enhanced-password-protection",
+    "2026-12-13-auth0-pricing-bot-detection",
+    "2026-12-13-auth0-pricing-private-deployment"
+  ],
+  "ATOMS_EXTENDED": [],
+  "FRICTIONS_RAISED": [
+    "25,000 MAU ceiling forces upgrade from Free to Essentials",
+    "6.8x price increase from Essentials ($35) to Professional ($240) for same 500 MAU",
+    "Custom quoting required for Enterprise, blocking quick cost evaluation",
+    "M2M Tokens not included in Free or Essentials plans",
+    "AI Identity likely requires Professional or higher tier",
+    "Startup program application adds friction vs immediate paid signup",
+    "Enterprise Private Deployment not available below Enterprise tier",
+    "Enhanced Password Protection excluded from Essentials and Free",
+    "Bot Detection add-on required for Enterprise-tier bot protection",
+    "Nonprofit discount negotiation adds procurement friction for Enterprise"
+  ],
+  "ERRORS": []
+}

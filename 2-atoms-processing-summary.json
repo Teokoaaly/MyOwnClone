@@ -1,0 +1,24 @@
+{
+  "ATOMS_CREATED": [
+    "2026-12-11-assemblyai-stt-3-7",
+    "2026-12-11-assemblyai-stt-addons",
+    "2026-12-11-assemblyai-stt-realtime",
+    "2026-12-11-assemblyai-stt-realtime-addons",
+    "2026-12-11-assemblyai-stt-sync",
+    "2026-12-11-assemblyai-stt-dictation",
+    "2026-12-11-assemblyai-tts",
+    "2026-12-11-assemblyai-speech-understanding",
+    "2026-12-11-assemblyai-guardrails"
+  ],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "/home/haxth3/wiki/0-raw/2026-12-11-assemblyai-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": [
+    "2026-11-01-assemblyai-realtime-3-6-pro-045-y-streaming-015",
+    "2026-12-11-assemblyai-stt-realtime",
+    "2026-12-11-assemblyai-stt-sync",
+    "2026-11-29-assemblyai-tts",
+    "2026-12-13-assemblyai-speaker-identification",
+    "2026-12-13-assemblyai-pii-text"
+  ]
+}

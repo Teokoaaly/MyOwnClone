@@ -1,0 +1,7 @@
+{
+  "CAPTURE": "2026-12-13-assemblyai-pricing.md",
+  "ATOMS_CREATED": ["2026-12-13-assemblyai-content-moderation", "2026-12-13-assemblyai-custom-formatting", "2026-12-13-assemblyai-diarization", "2026-12-13-assemblyai-dictation", "2026-12-13-assemblyai-entity-detection", "2026-12-13-assemblyai-keyphrases", "2026-12-13-assemblyai-keyterms", "2026-12-13-assemblyai-medical", "2026-12-13-assemblyai-pii-audio", "2026-12-13-assemblyai-pii-text", "2026-12-13-assemblyai-profanity", "2026-12-13-assemblyai-realtime-agent", "2026-12-13-assemblyai-realtime-new", "2026-12-13-assemblyai-sentiment", "2026-12-13-assemblyai-speaker-identification", "2026-12-13-assemblyai-stt-37-new", "2026-12-13-assemblyai-summarization", "2026-12-13-assemblyai-topic-detection", "2026-12-13-assemblyai-translation", "2026-12-13-assemblyai-tts", "2026-12-13-assemblyai-universal2", "2026-12-13-assemblyai-vetmode", "2026-12-13-assemblyai-voice-focus"],
+  "ATOMS_EXTENDED": [],
+  "FRICTIONS_RAISED": ["pricing-rate-consistency: STT-3.7 New $0.21/hr rate unchanged across 12-10 and 12-13 captures", "keyterms-model-designation: Keyterms Prompting available on STT-3.7 New vs STT-3.7 naming difference"],
+  "ERRORS": []
+}

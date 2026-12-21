@@ -1,0 +1,26 @@
+{
+  "ATOMS_CREATED": [
+    "2026-12-11-auth0-free-plan",
+    "2026-12-11-auth0-essentials",
+    "2026-12-11-auth0-professional",
+    "2026-12-11-auth0-enterprise",
+    "2026-12-11-auth0-addons",
+    "2026-12-11-auth0-ai-identity",
+    "2026-12-11-auth0-startup",
+    "2026-12-11-auth0-nonprofit",
+    "2026-12-11-auth0-custom-domains"
+  ],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-11-auth0-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": [
+    "Free plan offers 25K MAU at $0 vs Essentials $35/mes for 500 MAU — friction: user limit and per-user cost difference",
+    "Essentials $35/mes for 500 MAU vs Free 25K MAU free — friction: when to upgrade despite Free's generous limit",
+    "Professional same 500 MAU limit as Essentials but 6.86x more expensive — friction: value of enterprise features vs cost",
+    "Professional 500 MAU limit vs Enterprise custom pricing without limit — friction: SLA, support and compliance features justify Enterprise cost",
+    "AI Identity new control model doesn't fit neatly in existing FGA categories — friction: FGA vs AI Identity overlapping in 'granular control'",
+    "Startup program 100K MAU free 1 year with enterprise features vs Enterprise custom pricing — friction: unequal accessibility for eligible vs non-eligible startups",
+    "Free no requiere tarjeta para inscribirse pero sí para custom domains — friction: asymmetry between signing up and having a custom domain",
+    "Nonprofit discounts available but pathway to Enterprise with discounts not transparent — friction: scaling path unclear for growing nonprofits"
+  ]
+}

@@ -1,1 +1,23 @@
-{"CAPTURE":"2026-12-09-pricing.md - Lambda AI cloud pricing (captured 2026-12-09)","ATOMS_CREATED":["2026-12-09-lambda-a100-40gb-instance-1x","2026-12-09-lambda-a100-80gb-instance-1x","2026-12-09-lambda-a6000-instance-1x","2026-12-09-lambda-b200-cluster-8x","2026-12-09-lambda-b200-instance-1x","2026-12-09-lambda-gh200-instance-1x","2026-12-09-lambda-h100-cluster-8x","2026-12-09-lambda-h100-instance-1x","2026-12-09-lambda-price-change-nov-2026","2026-12-09-lambda-tax-note","2026-12-09-lambda-v100-instance-1x"],"ATOMS_EXTENDED":0,"FRICTIONS_RAISED":3,"ERRORS":[]}
+{
+  "CAPTURE": "2026-12-20-droplet-pricing-digitalocean-1",
+  "ATOMS_CREATED": [
+    "2026-12-20-digitalocean-per-second-billing",
+    "2026-12-20-digitalocean-basic-droplets",
+    "2026-12-20-digitalocean-cpu-optimized-droplets",
+    "2026-12-20-digitalocean-general-purpose-droplets",
+    "2026-12-20-digitalocean-memory-optimized-droplets",
+    "2026-12-20-digitalocean-storage-optimized-droplets",
+    "2026-12-20-digitalocean-v5-droplets"
+  ],
+  "ATOMS_EXTENDED": [],
+  "FRICTIONS_RAISED": [
+    "per-second-60s-minimum-nullifies-granularity-for-short-workloads",
+    "basic-droplets-may-not-satisfy-sustained-load",
+    "cpu-optimized-2-1-ratio-may-overprovision-memory",
+    "general-purpose-balanced-ratio-may-not-be-optimal-for-any-specific-workload",
+    "memory-optimized-8-gib-vcpu-may-be-insufficient-for-high-ratio-workloads",
+    "storage-optimized-extreme-io-focus-limits-memory-capacity",
+    "v5-shared-variant-may-not-suit-consistent-performance-workloads"
+  ],
+  "ERRORS": []
+}

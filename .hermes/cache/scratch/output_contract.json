@@ -1,7 +1,7 @@
 {
-  "ATOMS_CREATED": ["2026-1208-hetzner-cloud"],
+  "ATOMS_CREATED": ["2026-12-10-assemblyai-pricing"],
   "ATOMS_EXTENDED": [],
-  "CAPTURE": "2026-12-08-hetzner-cloud.md",
+  "CAPTURE": "2026-12-10-assemblyai-pricing.md moved from 0-raw/ to 0-raw/archive/; source file archived at sources/archive/2026-12-10-assemblyai-pricing.md",
   "ERRORS": [],
-  "FRICTIONS_RAISED": ["General Purpose pricing contradiction: €36.99/mo ex-VAT (this capture) conflicts with €43.49/mo ex-VAT baseline from seven consecutive captures in [2026-1109-hetzner-general-purpose-dedicated], marked for human judgment not auto-resolved"]
+  "FRICTIONS_RAISED": 1
 }

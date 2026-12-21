@@ -1,0 +1,16 @@
+{
+  "ATOMS_CREATED": [
+    "2026-12-11-lambda-b200-clusters.md",
+    "2026-12-11-lambda-h100-clusters.md",
+    "2026-12-11-lambda-b200-instance-volume.md",
+    "2026-12-11-lambda-h100-instance-volume.md",
+    "2026-12-11-lambda-a100-80gb.md",
+    "2026-12-11-lambda-a100-40gb-pcie.md",
+    "2026-12-11-lambda-v100-baseline.md",
+    "2026-12-11-lambda-gh200-intro.md"
+  ],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-11-lambda-ai-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": []
+}

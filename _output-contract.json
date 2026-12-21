@@ -1,0 +1,7 @@
+{
+  "ATOMS_CREATED": ["2026-12-11-digitalocean-basic-droplets", "2026-12-11-digitalocean-cpu-optimized-droplets", "2026-12-11-digitalocean-general-purpose-droplets", "2026-12-11-digitalocean-memory-optimized-droplets", "2026-12-11-digitalocean-storage-optimized-droplets", "2026-12-11-digitalocean-v5-droplets", "2026-12-11-digitalocean-per-second-billing", "2026-12-11-digitalocean-backup-pricing", "2026-12-11-digitalocean-snapshot-pricing", "2026-12-11-digitalocean-billing-models"],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "# # Simple, predictable pricing for virtual machines\nSource: sources/2026-12-11-digitalocean-pricing-droplets.md\nURL: https://www.digitalocean.com/pricing/droplets\nCaptured: 2026-12-11\nStatus: ready",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": []
+}

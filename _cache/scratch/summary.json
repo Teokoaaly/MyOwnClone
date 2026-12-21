@@ -1,0 +1,31 @@
+{
+  "CAPTURE": "/home/haxth3/wiki/0-raw/archive/2026-12-20-docs-tailscale-docs-12.md",
+  "ATOMS_CREATED": [
+    "2026-12-20-tailscale-zero-trust",
+    "2026-12-20-tailscale-remote-teams",
+    "2026-12-20-tailscale-multi-cloud",
+    "2026-12-20-tailscale-ci-cd",
+    "2026-12-20-tailscale-edge-devices",
+    "2026-12-20-tailscale-iot-devices",
+    "2026-12-20-tailscale-subnet-routers",
+    "2026-12-20-tailscale-exit-nodes",
+    "2026-12-20-tailscale-dns-acls",
+    "2026-12-20-tailscale-login-gateways",
+    "2026-12-20-tailscale-pricing-features"
+  ],
+  "ATOMS_EXTENDED": [],
+  "FRICTIONS_RAISED": [
+    "Zero Trust claim confirmed across 2026-12-13 and 2026-12-20 captures; both sources state Tailscale replaces legacy VPN/SASE/PAM",
+    "Remote teams isolated as distinct use case from multi-category platform claim in 2026-12-13 core value atom",
+    "Multi-cloud highlighted as specific focus in docs capture versus platform-wide claim in 2026-12-13",
+    "CI/CD integration presented as distinct workflow benefit alongside platform-level claim",
+    "Edge devices separated from combined Edge & IoT category in core value atom",
+    "IoT devices distinguished from Edge devices; overlapping but different connectivity requirements",
+    "Subnet routers introduced as technical mechanism not explicitly in core value proposition",
+    "Exit nodes presented as distinct connectivity feature separate from device-focused claims",
+    "DNS and ACLs specified as concrete implementation details beneath Zero Trust model abstraction",
+    "Login gateways described as user-facing deployment model versus underlying ACL permission system",
+    "Pricing model (free small teams, paid advanced features) addressed separately from feature set claims"
+  ],
+  "ERRORS": []
+}

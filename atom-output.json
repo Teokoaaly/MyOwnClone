@@ -11,7 +11,15 @@
       "2026-12-03-digitalocean-free-credit",
       "2026-12-03-digitalocean-billing-alerts",
       "2026-12-03-digitalocean-marketplace-apps",
-      "2026-12-03-digitalocean-refund-policy"
+      "2026-12-03-digitalocean-refund-policy",
+      "2026-12-10-auth0-pricing-free",
+      "2026-12-10-auth0-pricing-essentials",
+      "2026-12-10-auth0-pricing-professional",
+      "2026-12-10-auth0-pricing-enterprise",
+      "2026-12-10-auth0-pricing-startups",
+      "2026-12-10-auth0-pricing-deployment",
+      "2026-12-10-auth0-pricing-trial",
+      "2026-12-10-auth0-pricing-m2m"
     ]
   },
   "atoms_extended": {
@@ -26,6 +34,16 @@
     "v5 Droplets (5th Gen AMD EPYC) require newer hardware support; workloads needing AVX-512 or specific EPYC instructions may be constrained to v5 types, creating cost and compatibility friction with older generation types",
     "$5 free credit consumption rates vary significantly by droplet type and usage pattern, from lasting full 90 days on small basic droplets to being exhausted in hours on high-end storage-optimized droplets",
     "Per-second billing provides cost transparency but operates on a different granularity than monthly budgeting alerts, creating near-threshold notifications for many short-lived workloads and making correlation with actual usage difficult",
-    "No-refund policy combined with per-second billing's 60-second minimum charge creates tension: customers are discouraged from rapid experimentation despite per-second billing's intent to enable it, as even short experiments incur a baseline cost"
+    "No-refund policy combined with per-second billing's 60-second minimum charge creates tension: customers are discouraged from rapid experimentation despite per-second billing's intent to enable it, as even short experiments incur a baseline cost",
+    "Auth0 Free plan 25,000 MAU ceiling forces upgrade to paid tier, creating hard threshold for growing projects",
+    "Essentials $35/mo for 500 MAU vs Professional $240/mo for same 500 MAU: 6.8x price increase for identical MAU limit, highlighting feature-driven vs scale-driven tiering",
+    "Professional to Enterprise jump requires custom quoting, creating sales friction and making cost comparison impossible without engagement",
+    "Auth0 Startup program requires application process, not self-service, with uncertain approval timeline that may leave early-stage teams uncovered",
+    "After startup year, teams must negotiate custom enterprise pricing, creating pricing discontinuity",
+    "M2M Tokens add-on pricing not publicly disclosed, requiring sales inquiry for cost evaluation",
+    "Private Deployment Add-on combines with Enterprise tier, significantly increasing cost and operational complexity for regulated workloads",
+    "22-day trial provides adequate evaluation window, but 25,000 MAU ceiling during/after trial creates urgency for rushed pricing decisions",
+    "Public Cloud Free tier may not meet data residency requirements for regulated industries (HIPAA, PCI)",
+    "M2M Tokens add-on cost not separately disclosed, requiring sales inquiry beyond base plan price"
   ]
 }

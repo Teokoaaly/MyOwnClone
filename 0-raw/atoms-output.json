@@ -1,0 +1,40 @@
+{
+  "ATOMS_CREATED": [
+    "2026-12-10-deepgram-free-credit",
+    "2026-12-10-deepgram-paygo-no-minimums",
+    "2026-12-10-deepgram-growth-plan",
+    "2026-12-10-deepgram-stt-basic",
+    "2026-12-10-deepgram-stt-addons",
+    "2026-12-10-deepgram-tts-basic",
+    "2026-12-10-deepgram-voice-agent",
+    "2026-12-10-deepgram-audio-intelligence",
+    "2026-12-10-deepgram-concurrency",
+    "2026-12-10-deepgram-multichannel",
+    "2026-12-10-deepgram-selfhost",
+    "2026-12-10-deepgram-security",
+    "2026-12-10-deepgram-volume-disc",
+    "2026-12-10-deepgram-deprecated-models",
+    "2026-12-10-deepgram-refund"
+  ],
+  "ATOMS_EXTENDED": [],
+  "CAPTURE": "2026-12-10-deepgram-pricing.md moved from 0-raw/ to 0-raw/archive/; 15 atomic notes created in 2-atoms/ with sources at sources/2026-12-10-deepgram-pricing.md",
+  "ERRORS": [],
+  "FRICTIONS_RAISED": [
+    "Free credit consumption rate varies by model and add-on selection (Keyterm Prompting, Speaker Diarization, Audio Intelligence tokens)",
+    "Multichannel audio billing doubles cost versus single-channel assumptions",
+    "Keyterm Prompting only available on newer model tiers, not on base models",
+    "Speaker Diarization costs 15% less on Growth plan vs Pay as you go",
+    "Audio Intelligence output tokens cost twice as much as input analysis tokens",
+    "Standard voice agent rate $0.075/min; BYO TTS/LLM reduces to $0.056–$0.040/min but requires external service integration",
+    "HIPAA BAAs and GDPR EU endpoints are Enterprise-only, not available on Pay as you go or Growth",
+    "FIPS 140-3 images only available for self-hosted deployments, not cloud service",
+    "Volume discount commitment threshold not publicly quantified ('millions of minutes per month')",
+    "30-day refund window starts from credit purchase date, not first use date",
+    "Deprecated Nova-2/Enhanced/Base rates higher than current standard Nova-3 rates",
+    "Concurrency limit 150 on Pay as you go may be insufficient for bursty traffic; 225 on Growth provides headroom",
+    "Growth overage premium of +10% charged weekly; requires card on file to avoid 402 errors",
+    "Avoiding 10% overage premium requires early renewal with new Growth plan, resetting credits and moving billing cycle",
+    "Self-hosting requires NVIDIA GPU procurement and operational overhead for cluster management",
+    "Custom model training timelines and costs not disclosed upfront, requiring sales negotiation"
+  ]
+}
